@@ -203,10 +203,9 @@ li {
 .blackaddvert img {
   display: none;
 }
+
+.foodimgsize img,
 .recipe img {
-  width: 20%;
-  }
-.foodimgsize img {
   height: 300px;
   width: auto;
 }
@@ -620,10 +619,11 @@ width: 40%;
   text-align: center;
 }
 .yoga-page-intro,
-.foodprep {
+.lgcfoodprep {
   width: 50%;
   padding-right: 20px;
 }
+
 .yogalates {
   flex: 1 1;
 }
@@ -748,7 +748,9 @@ footer {
     display: none;
   }
   .recipe img {
-    width: 50%;
+    /* display: block;
+    width: 50%; */
+    height: 150px;
   }
 
   .media-pttext {
@@ -777,7 +779,8 @@ footer {
   .training-card {
     width: 100%;
   }
-  .yoga-page-intro {
+  .yoga-page-intro,
+  .lgcfoodprep {
     width: unset;
     padding-right: unset;
   }
@@ -792,5 +795,11 @@ footer {
   .blackaddvert img {
     display: block;
     width: 50%;
+  }
+  .mango {
+  position: absolute;
+    z-index: 1;
+     padding-left: 190px;
+    padding-top: 40px;
   }
 }
