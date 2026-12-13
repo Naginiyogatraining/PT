@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workshop</title>
+    <title>Backband Workshop | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Backband workshop in Reading: improve shoulder mobility and posture with guided backbend preparation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Backband Workshop | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Backband workshop in Reading: improve shoulder mobility and posture with guided backbend preparation." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/backband.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
@@ -22,35 +31,11 @@
   </head>
 
   <body class="inter-textfamily">
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines"><span></span> </span>
-
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                 <a href="./recipies.html">Recipies</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
 
     <div class="xl-text">
-      <h2>Backband Workshop</h2>
+      <h1>Backband Workshop</h1>
     </div>
 
     <div class="flex">
@@ -66,46 +51,11 @@
         </p>
         <h4>What You’ll Learn</h4>
         <ul>
-          <li>
-            Comprehensive Warm-Up and Preparation: 
-          </li>
-            <p>You’ll start with effective
-            warm-up sequences that prepare your shoulders, spine, and hips for
-            backbending. Expect dynamic stretches and mobility drills; such as
-            cat-cow, glute bridges, and lunges to ensure your body is ready for
-            deeper work.</p>
-          <li>
-            Step-by-Step Progressions: 
-          </li>
-            <p>We’ll break down the mechanics of key
-            backbending poses, from gentle options like cobra and bridge to more
-            advanced shapes. You’ll learn how to engage the right muscles,
-            especially the glutes, core, and back, to support your spine and
-            avoid compression.</p>
-          <li>
-            Individual Guidance and Props: 
-          </li>
-            <p>With a small group setting, you’ll
-            receive personalized feedback and hands-on adjustments as
-            appropriate. Props such as blocks and straps will be used to make
-            backbends accessible and comfortable for everyone, regardless of
-            experience level.</p>
-          <li>
-            Mobility and Strength Drills: 
-          </li>
-            <p>Through targeted exercises, you’ll
-            improve flexibility in your shoulders and hip flexors and build
-            strength in your posterior chain. Drills may include prone shoulder
-            lifts, couch stretches, and thoracic spine mobility work. Each
-            chosen to help you safely progress toward deeper backbends.</p>
-          <li>
-            Breathwork and Body Awareness: 
-          </li>
-            <p>Breathing techniques will be
-            integrated throughout the session to support healthy spinal
-            movement, enhance focus, and help you relax into each pose. You’ll
-            also develop greater awareness of your body’s limits and learn how
-            to listen to its signals.</p>
+          <li><strong>Comprehensive Warm-Up and Preparation:</strong> You’ll start with effective warm-up sequences that prepare your shoulders, spine, and hips for backbending. Expect dynamic stretches and mobility drills; such as cat-cow, glute bridges, and lunges to ensure your body is ready for deeper work.</li>
+          <li><strong>Step-by-Step Progressions:</strong> We’ll break down the mechanics of key backbending poses, from gentle options like cobra and bridge to more advanced shapes. You’ll learn how to engage the right muscles, especially the glutes, core, and back, to support your spine and avoid compression.</li>
+          <li><strong>Individual Guidance and Props:</strong> With a small group setting, you’ll receive personalized feedback and hands-on adjustments as appropriate. Props such as blocks and straps will be used to make backbends accessible and comfortable for everyone, regardless of experience level.</li>
+          <li><strong>Mobility and Strength Drills:</strong> Through targeted exercises, you’ll improve flexibility in your shoulders and hip flexors and build strength in your posterior chain. Drills may include prone shoulder lifts, couch stretches, and thoracic spine mobility work. Each chosen to help you safely progress toward deeper backbends.</li>
+          <li><strong>Breathwork and Body Awareness:</strong> Breathing techniques will be integrated throughout the session to support healthy spinal movement, enhance focus, and help you relax into each pose. You’ll also develop greater awareness of your body’s limits and learn how to listen to its signals.</li>
         </ul>
         <!-- <p>
           How to safely approach and progress backbends, from foundational to
@@ -117,29 +67,19 @@
         <div class="btn-group">
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/backbend-workshop',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87"
+              data-calendly="https://calendly.com/eudoxia87/backbend-workshop"
               >Book here</a
             >
           </div>
         </div>
       </div>
-      <img src="./pic/backband.jpg" alt="backband" />
+      <img width="652" height="768" src="./pic/backband.jpg" alt="backband" loading="lazy"/>
     </div>
 
     
-      <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+      <div data-include="partials/footer.html"></div>
     
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+</body>
 </html>

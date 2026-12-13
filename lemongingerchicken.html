@@ -3,39 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recipies</title>
+    <title>Lemon &amp; Ginger Chicken Recipe | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Lemon & ginger chicken recipe with pineapple mango salsa and coconut rice. A fresh, healthy dinner idea." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lemon &amp; Ginger Chicken Recipe | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Lemon &amp; ginger chicken recipe with pineapple mango salsa and coconut rice. A fresh, healthy dinner idea." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/chickenmangosalsa/chicken.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines">
-          <span></span>
-        </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipies.html">Recipies</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
     <div class="blue-bg">
       <div class="indexbasedecoration">
-        <h2>Lemon Ginger Chicken with Pineapple Mango Salsa</h2>
+        <h1>Lemon Ginger Chicken with Pineapple Mango Salsa</h1>
         <p>
           This tropical-inspired bowl is the perfect combination of sweet,
           tangy, and spicy.
@@ -52,7 +38,7 @@
             <li>1/4 cup soy sauce</li>
             <li>1/4 cup lemon juice</li>
             <li>1 tbsp fresh ginger, grated</li>
-            <li>1 tbsp cup honey</li>
+            <li>1 tbsp honey</li>
             <li>Zest of 1 lemon</li>
             <li>Salt & pepper to taste</li>
           </ul>
@@ -77,13 +63,11 @@
 <img
           class="squareimg"
           src="./chickenmangosalsa/chicken.jpg"
-          alt="chicken prep"
-        />
+          alt="chicken prep" loading="lazy" width="900" height="900"/>
         <img
           class="squareimg"
           src="./chickenmangosalsa/marinade.jpg"
-          alt="marinade recipe"
-        />
+          alt="marinade recipe" loading="lazy" width="900" height="900"/>
         </div>
       </div>
 
@@ -109,8 +93,7 @@
         <img
           class="mango"
           src="./chickenmangosalsa/rice.jpg"
-          alt="rice prep"
-        />
+          alt="rice prep" loading="lazy" width="900" height="900"/>
       </div>
 
         <div class="recipe">
@@ -118,8 +101,7 @@
           <img
           class="mango"
           src="./chickenmangosalsa/salsa.jpg"
-          alt="salsa prep"
-        />
+          alt="salsa prep" loading="lazy" width="900" height="900"/>
       <div class="lgcfoodprep">
         <h4>Pineapple Mango Salsa:</h4>
 
@@ -129,6 +111,7 @@
           <li>1/2 cup diced mango</li>
           <li>1/4 cup diced red onion</li>
           <li>1 tbsp lime juice</li>
+          <li>Fresh cilantro, chopped, to taste</li>
           <li>Salt & pepper to taste</li>
         </ul>
         <p class="textstyle">
@@ -141,12 +124,7 @@
         
       </div>
 </div>
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+    <div data-include="partials/footer.html"></div>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+</body>
 </html>

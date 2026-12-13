@@ -3,39 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Energy Balls</title>
+    <title>Energy Balls Recipe | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="No-bake energy balls recipe: oats, nut butter and chocolate. Quick healthy snacks and lunches." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Energy Balls Recipe | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="No-bake energy balls recipe: oats, nut butter and chocolate. Quick healthy snacks and lunches." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/energyballs/eb1.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,500&display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines">
-          <span></span>
-        </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipies.html">Recipies</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
 
     <div class="blue-bg">
-      <h2 class="indexbasedecoration">Energy Balls</h2>
+      <h1 class="indexbasedecoration">Energy Balls</h1>
       <div class="textstyle">
         <div class="recipe">
           <div>
@@ -51,7 +40,7 @@
             </ul>
           </div>
 
-          <img src="./energy balls/eb1.jpg" alt="Energy Balls recipe" />
+          <img width="900" height="900" src="./energyballs/eb1.jpg" alt="Energy Balls recipe" loading="lazy"/>
         </div>
 <p>
           Combine all ingredients into a food processor, then blend it to make a
@@ -70,12 +59,7 @@
       </div>
     </div>
 
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+    <div data-include="partials/footer.html"></div>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+</body>
 </html>

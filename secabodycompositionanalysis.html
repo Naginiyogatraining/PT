@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>seca-body-composition-analysis</title>
+    <title>seca Body Composition Analysis | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="seca TRU body composition analysis in Reading: precise fat, muscle and water measurements with expert guidance." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="seca Body Composition Analysis | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="seca TRU body composition analysis in Reading: precise fat, muscle and water measurements with expert guidance." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/secaposter.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
@@ -24,35 +33,11 @@
   </head>
 
   <body class="inter-textfamily">
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines"><span></span> </span>
-
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipies.html">Recipies</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
 
     <div class="xl-text">
-      <h2>KNOW YOUR FULL BODY COMPOSITION</h2>
+      <h1>KNOW YOUR FULL BODY COMPOSITION</h1>
     </div>
 
     <div class="seca-wrapper">
@@ -67,7 +52,7 @@
           me and is repeated when you renew your program plan. This is a
           complimentary service, so there is no additional charge to my clients
           for this. If you are not undergoing any personal training programme,
-          you can still welcome to book a body composition scan. You can arrange
+          you're still welcome to book a body composition scan. You can arrange
           your appointment on a day and time that's convenient for you, it takes
           no longer than 10-15 minutes for the scan to complete and get your
           digital report. Your results are available immediately on SECA
@@ -116,7 +101,7 @@
           </p>
           <li>Body composition history:</li>
           <p>
-            After your InBody test is taken, your results are saved onto the
+            After your seca body-composition analysis is taken, your results are saved onto the
             device and can be recalled if a unique ID is entered at the
             beginning of the test. The cumulative graph quickly shows changes in
             your body composition so that dietary and/or exercise modifications
@@ -132,24 +117,19 @@
 
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/seca-tru-ultra-body-composition',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87"
+            data-calendly="https://calendly.com/eudoxia87/seca-tru-ultra-body-composition"
             >Book Your SECA Body Composition Scan
           </a>
         </div>
       </div>
-      <img src="./pic/secaposter.jpg" alt="seca" />
+      <img width="1131" height="1600" src="./pic/secaposter.jpg" alt="seca" loading="lazy"/>
     </div>
 
     <!-- seca Body Composition Analysis     -->
 
-    <!-- <div class="flex">
-      <h1>Frequently Asked Questions</h1>
+    <div class="flex">
+      <h2>Frequently Asked Questions</h2>
     </div>
 
     <div class="faq-section">
@@ -189,15 +169,10 @@
           </p>
         </div>
       </div>
-    </div> -->
+    </div>
 
   
-      <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+      <div data-include="partials/footer.html"></div>
     
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+</body>
 </html>

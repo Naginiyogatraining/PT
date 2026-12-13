@@ -1,5 +1,18 @@
 @import url("./menu.css");
-@import url("./formcarry-container.css");
+
+/* ============================================================
+   Brand palette (single source of truth)
+   ============================================================ */
+:root {
+  --navy: #0c1f36;        /* primary dark blue: backgrounds, headings */
+  --navy-mid: #1b405e;    /* mid blue: card/section backgrounds */
+  --gold: #c79e52;        /* brand gold: accents, buttons */
+  --gold-border: #c4a668; /* muted gold: image frames */
+  --blue: #7faecb;        /* light blue: highlights */
+  --blue-soft: #7faecbda; /* light blue @ ~85% alpha */
+  --gray: #a6a6a6;        /* neutral gray */
+}
+
 
 /* RESET */
 /* http://meyerweb.com/eric/tools/css/reset/ 
@@ -164,7 +177,7 @@ h4 {
   text-underline-offset: 10px;
 }
 a {
-  color: #0c1f36;
+  color: var(--navy);
   text-decoration: none;
 }
 li {
@@ -236,9 +249,6 @@ li {
 .xl-text h2 {
   font-size: 3.5rem;
 }
-.page100vh {
-  height: 100vh; /*energyballs.htm strech to full screen */
-}
 .texaligncenter {
   text-align: center;
 }
@@ -272,17 +282,14 @@ li {
   text-align: center;
   align-content: center;
 }
-.highliht {
+.highlight {
   color: white;
-  background-color: #0c1f36;
+  background-color: var(--navy);
   font-size: 1.5rem;
   border-radius: 30px;
   padding: 5px 20px;
 }
 
-.center-text {
-  flex-basis: 100%;
-}
 
 .oblique-text {
   font-family: "Roboto Condensed", sans-serif;
@@ -305,16 +312,12 @@ li {
   margin: 5px;
 }
 .goldframeforimg {
-  border: 5px solid #c4a668;
+  border: 5px solid var(--gold-border);
   border-radius: 20px;
   /* width: 100%; */
   filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
 }
 
-.align-center {
-  height: 100%;
-  align-items: center;
-}
 
 .links {
   display: flex;
@@ -334,7 +337,7 @@ li {
 }
 .btn {
   border: none;
-  background: #c79e52;
+  background: var(--gold);
   padding: 12px 30px;
   margin: 10px;
   border-radius: 30px;
@@ -344,7 +347,7 @@ li {
   cursor: pointer;
 }
 .button {
-  background-color: #0c1f36;
+  background-color: var(--navy);
   border: 2px solid white;
   border-radius: 15px;
   filter: drop-shadow(rgba(0, 0, 0, 0.781) 0.5rem 0.5rem 3px);
@@ -375,7 +378,7 @@ li {
 .button a {
   color: white;
 }
-.button a:hover {
+.button:hover {
   background-color: #000000;
 }
 
@@ -408,23 +411,20 @@ li {
   text-shadow: 2px 2px black;
 }
 .blue {
-  background-color: #7faecb;
+  background-color: var(--blue);
 }
 .gold {
-  background-color: #c79e52;
-  color: #0c1f36;
+  background-color: var(--gold);
+  color: var(--navy);
 }
 .blue-transparent {
-  background-color: #7faecbda;
+  background-color: var(--blue-soft);
 }
 .seca-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-}
-.secatextandimg {
-  width: 80%;
 }
 .seca-wrapper img {
   max-width: 700px; /* makes the image scale down if it has to, but never scale up to be larger than its real size. use: px, fit-content, % */
@@ -434,7 +434,7 @@ li {
   font-weight: bolder;
 }
 .seca-wrapper li,
-.discription li,
+.description li,
 .yoga-page-intro li,
 .backband-wrapper li {
   font-weight: bolder;
@@ -477,7 +477,7 @@ li {
 .golditem-card {
   display: flex;
   flex-direction: column;
-  background-color: #c79e52;
+  background-color: var(--gold);
    /*width: fit-content;    if img size changed the frame width changes too */
 width: 40%;
   border: 5px solid transparent;
@@ -595,7 +595,7 @@ width: 40%;
   margin-top: 100px;
 }
 .yogaholidaytext2 {
-  background-color: #a6a6a6;
+  background-color: var(--gray);
   z-index: 1;
   padding: 50px 20px;
   margin: 100px -280px 100px 0px;
@@ -626,11 +626,6 @@ width: 40%;
 
 .yogalates {
   flex: 1 1;
-}
-.groupclass-text {
-  text-align: justify;
-  padding: 40px;
-  margin-top: 250px;
 }
 
 /* ////////////////////////////////////////legal-conact-wrapper/////////////////// */
@@ -681,7 +676,7 @@ width: 40%;
 }
 footer {
   text-align: center;
-  background-color: #1b405e;
+  background-color: var(--navy-mid);
   padding: 10px;
   color: white;
 }
@@ -695,6 +690,10 @@ footer {
     max-width: 400px;
   }
 }
+.stretch-100vh {
+  height: 100vh; /* index.html stretches to full screen (moved out of mobile MQ: bug #40) */
+}
+
 @media (max-width: 1000px) {
   h1,
   h2 {
@@ -714,9 +713,6 @@ footer {
   }
   .index img {
     width: 100%;
-  }
-  .strech100vh {
-    height: 100vh; /*index htm strech to full screen */
   }
   .cpp_yoga {
     padding-top: 20px;
@@ -753,11 +749,7 @@ footer {
     height: 150px;
   }
 
-  .media-pttext {
-    display: block;
-    padding-top: 200px;
-  }
-  .yogaholiday-card1 {
+    .yogaholiday-card1 {
     flex-direction: column;
     text-align: center;
     color: white;
@@ -784,11 +776,7 @@ footer {
     width: unset;
     padding-right: unset;
   }
-  .bbimg {
-    order: 2;
-    width: 100%;
-  }
-  .review {
+    .review {
     display: block;
     padding: 20px;
   }
@@ -801,5 +789,17 @@ footer {
     z-index: 1;
      padding-left: 190px;
     padding-top: 55px;
+  }
+}
+
+/* Accessibility: respect reduced-motion preference (bug #51) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
