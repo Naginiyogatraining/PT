@@ -3,38 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blog</title>
+    <title>Training Types | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Training types available at Nagini: 1:1 personal training, small group sessions and online coaching in Reading." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Training Types | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Training types available at Nagini: 1:1 personal training, small group sessions and online coaching in Reading." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/t2.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines">
-          <span></span>
-        </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipies.html">Recipies</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
     <div class="blue card-text">
-      <h2>Methods of Training</h2>
+      <h1>Methods of Training</h1>
       <p>
         My cleverly structured home & gym workout programs will make you fall in
         love with training. <br />
@@ -49,7 +35,7 @@
 
     <div class="flex blue">
       <div class="training-card">
-        <img src="./pic/t2.jpg" alt="mc" />
+        <img width="500" height="500" src="./pic/t2.jpg" alt="mc" loading="lazy"/>
         <div class="textstyle">
           <h3>CARDIOVASCULAR TRAINING</h3>
           <p>
@@ -79,7 +65,7 @@
       </div>
 
       <div class="training-card">
-        <img src="./pic/t3.jpg" alt="yoga pose" />
+        <img width="500" height="500" src="./pic/t3.jpg" alt="yoga pose" loading="lazy"/>
         <div class="textstyle">
           <h3>WEIGHT TRAINING</h3>
           <p>
@@ -105,7 +91,7 @@
       </div>
 
       <div class="training-card">
-        <img src="./pic/t1.jpg" alt="yoga pose" />
+        <img width="500" height="500" src="./pic/t1.jpg" alt="yoga pose" loading="lazy"/>
         <div class="textstyle">
           <h3>FLEXIBILITY TRAINING</h3>
           <p>
@@ -155,13 +141,8 @@
       </p>
     </div>
 
-    
-      <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
-    
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+    <div class="footercontainer">
+      <div data-include="partials/footer.html"></div>
+    </div>
+</body>
 </html>

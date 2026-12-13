@@ -3,9 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home</title>
+    <title>Home | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Personal training, yoga classes and wellness programmes in Reading with Eudoxia Hannl. Book a free intro session today." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Home | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Personal training, yoga classes and wellness programmes in Reading with Eudoxia Hannl. Book a free intro session today." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
-
+    
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
       rel="stylesheet"
@@ -16,12 +25,10 @@
       async
     ></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@1,500&display=swap" rel="stylesheet">
+      <link rel="preload" as="image" href="./pic/coach.1000x1000px.jpg" />
   </head>
 
   <body class="inter-textfamily">
@@ -32,43 +39,24 @@
         <ul class="links">
           <li><a href="./personaltraining.html">Personal Training</a></li>
           <li><a href="./yoga.html">Yoga/Pilates</a></li>
-          <li><a href="./recipes.html">Recipes</a></li>
+          <li><a href="./recipies.html">Recipes</a></li>
         </ul>
       </nav>
     </div>
     
 </header> -->
-    <header>
-      <div class="mobile-menu-button">
-        <div class="lines-button" onclick="buttonToggle(this)">
-          <span class="lines"><span></span> </span>
-        </div>
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipies.html">Recipies</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="gray header"></div>
-    </header>
-    <div class="gray coach__wrapper">
+<header >
+  
+
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
+<div class="gray header">
+     </div>
+
+</header>
+    <div class=" gray coach__wrapper">
       <div class="transparenttextdecoration">
-        <h2>Meet your coach</h2>
+        <h1>Meet your coach</h1>
         <p>
           Hello everyone, I’m Eudoxia, founder of Nagini Yoga and Personal
           Training. My passion is helping people like you achieve your fitness
@@ -113,13 +101,8 @@
           </p>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87"
+              data-calendly="https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session"
               >introductory offer</a
             >
           </div>
@@ -128,53 +111,52 @@
         <img
           class="goldframeforimg"
           src="./pic/coach.1000x1000px.jpg"
-          alt="image from instructor"
-        />
+          alt="image from instructor" fetchpriority="high" width="1000" height="1000"/>
       </div>
     </div>
 
     <!-- services start      -->
     <div class="services_wrapper">
       <div class="topic-text">
-        <h2>SERVICES</h2>
-        <p>
-          I will be the person who will show you that nothing is impossible. My
-          passion is to help people change their lifestyles to live a complete
-          quality life.
-          <br />
-          I can't wait to welcome you to my new training program and help you
-          achieve the perfect shape of you!<br />
-          ARE YOU READY?
-        </p>
-      </div>
+      <h2>SERVICES</h2>
+      <p>
+        I will be the person who will show you that nothing is impossible. My
+        passion is to help people change their lifestyles to live a complete
+        quality life.
+        <br />
+        I can't wait to welcome you to my new training program and help you
+        achieve the perfect shape of you!<br />
+        ARE YOU READY?
+      </p>
+</div>
       <div class="classicon-wrapper">
         <div>
           <a href="./personaltraining.html">
-            <img src="./pic/b&w3.3.jpg" alt="Personal Training" />
+            <img width="500" height="500" src="./pic/b&w3.3.jpg" alt="Personal Training" loading="lazy"/>
             <h2>Personal Training</h2>
           </a>
         </div>
         <div>
           <a href="./yoga.html">
-            <img src="./pic/b&w4.4.jpg" alt="yoga and pilates" />
+            <img width="500" height="500" src="./pic/b&w4.4.jpg" alt="yoga and pilates" loading="lazy"/>
             <h2>Yoga/Pilates</h2>
           </a>
         </div>
         <div>
           <a href="./group.html">
-            <img src="./pic/b&w2.2.jpg" alt="Group Classes" />
+            <img width="500" height="500" src="./pic/b&w2.2.jpg" alt="Group Classes" loading="lazy"/>
             <h2>Workout Plans</h2>
           </a>
         </div>
         <div>
           <a href="./workshop.html">
-            <img src="./pic/b&w1.1.jpg" alt="Workshop" />
+            <img width="500" height="500" src="./pic/b&w1.1.jpg" alt="Workshop" loading="lazy"/>
             <h2>Workshop</h2>
           </a>
         </div>
         <div>
           <a href="./secabodycompositionanalysis.html">
-            <img src="./pic/b&w-seca.jpg" alt="seca" />
+            <img width="900" height="900" src="./pic/b&w-seca.jpg" alt="seca" loading="lazy"/>
             <h2>Body Composition</h2>
           </a>
         </div>
@@ -184,31 +166,26 @@
     <!-- consultation container     -->
 
     <div class="gold topic-text">
-      <h2>BOOK YOUR <span class="highliht">FREE</span> TRY-OUT TRAINING</h2>
-
-      <p>
-        Let's meet and discuss your fitness goals and develop a customized plan
-        to meet your needs. Schedule time with me and choose the location that
-        suits you best.
-        <br />
-        <a href="./tou.html">*Terms of Service</a>
-      </p>
-
+      <h2>BOOK YOUR <span class="highlight">FREE</span> TRY-OUT TRAINING</h2>
+      
+        <p>
+          Let's meet and discuss your fitness goals and develop a customized
+          plan to meet your needs. Schedule time with me and choose the location
+          that suits you best.
+          <br />
+          <a href="./tou.html">*Terms of Service</a>
+        </p>
+      
       <div class="btn-group">
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/free-pt-consultation',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87"
+            data-calendly="https://calendly.com/eudoxia87/free-pt-consultation"
             >The Atrium Health Club
           </a>
         </div>
         <!-- <div class="button">
-                <a href=""onclick="Calendly.initPopupWidget({url: 'https://calendly.com/eudoxia87/consultation',});return false;">Outdoor
+                <a href="https://calendly.com/eudoxia87"data-calendly="https://calendly.com/eudoxia87/consultation">Outdoor
                 </a>
               </div> -->
       </div>
@@ -220,10 +197,10 @@
       <div class="yb-wrapper">
         <div class="ybimg-wrapper">
           <div class="yp1">
-            <img class="yp" src="./pic/y2.jpg" alt="yoga pose" />
+            <img width="900" height="600" class="yp" src="./pic/y2.jpg" alt="yoga pose" loading="lazy"/>
           </div>
           <div class="yp2">
-            <img class="yp" src="./pic/y1.jpg" alt="yoga pose" />
+            <img width="900" height="600" class="yp" src="./pic/y1.jpg" alt="yoga pose" loading="lazy"/>
           </div>
         </div>
 
@@ -253,20 +230,21 @@
     <!-- -- addvertisement container start ---------- -->
 
     <div class="gold topic-text">
-      <h2>INTRODUCING...</h2>
-      <h3>SPLIT TRAINING WORKOUT PLAN</h3>
-      <p>
-        As a personal trainer, I know just how transformative regular exercise
-        can be – and I truly believe in the benefits of regular training. That
-        is why I set up this 7-Day Transformational Workout Plan to be
-        accessible to everyone, with a selection of my favourite exercises.
-      </p>
-      <h2>7-Day Gym Workout Plan: Full Body Tone</h2>
-      <p>
-        Hope you join this new fitness mini-program, and you will enjoy my new
-        virtual workout program.
-      </p>
-
+      
+        <h2>INTRODUCING...</h2>
+        <h3>SPLIT TRAINING WORKOUT PLAN</h3>
+        <p>
+          As a personal trainer, I know just how transformative regular exercise
+          can be – and I truly believe in the benefits of regular training. That
+          is why I set up this 7-Day Transformational Workout Plan to be
+          accessible to everyone, with a selection of my favourite exercises.
+        </p>
+        <h2>7-Day Gym Workout Plan: Full Body Tone</h2>
+        <p>
+          Hope you join this new fitness mini-program, and you will enjoy my new
+          virtual workout program.
+        </p>
+      
       <div class="btn-group">
         <div class="button">
           <a href="./group.html">Learn More</a>
@@ -281,16 +259,7 @@
         <h4>Legal</h4>
         <ul>
           <li>
-            <a>Privacy Policy</a>
-          </li>
-          <li>
-            <a>Cookie Policy</a>
-          </li>
-          <li>
             <a href="./tou.html">Terms of Service</a>
-          </li>
-          <li>
-            <a>Disclaimer</a>
           </li>
         </ul>
         <div class="cpp">
@@ -300,8 +269,7 @@
             <img
               alt="ClassPass Partner"
               src="https://partners-new.classpass.com/hubfs/ClassPass/badges/ClassPass-CPpartner-black.png"
-              width="200px"
-            />
+              width="200px" loading="lazy"/>
           </a>
         </div>
       </div>
@@ -318,24 +286,23 @@
         <div class="smallicons">
           <div>
             <a href="https://www.facebook.com/profile.php?id=61573713380263">
-              <img class="tiny" src="./pic/fb.jpg" />
+              <img width="60" height="60" class="tiny" src="./pic/fb.jpg" alt="Facebook" loading="lazy"/>
             </a>
           </div>
           <div>
             <a
               target="_blank"
               href="https://www.instagram.com/naginiyogatraining"
-            >
-              <img class="tiny" src="./pic/insta-1.jpg" alt="instagram" />
+             rel="noopener">
+              <img width="60" height="60" class="tiny" src="./pic/insta-1.jpg" alt="instagram" loading="lazy"/>
             </a>
           </div>
           <div>
-            <a href="https://api.whatsapp.com/send?phone=+447490691251">
+            <a href="https://wa.me/447490691251">
               <img
                 class="tiny"
                 src="./pic/whatsapp.jpg"
-                alt="tel:+447490691251"
-              />
+                alt="tel:+447490691251" loading="lazy" width="60" height="60"/>
             </a>
           </div>
           <div>
@@ -343,8 +310,7 @@
               <img
                 class="tiny"
                 src="./pic/mail.jpg"
-                alt="naginiyogatraining@gmail.com"
-            /></a>
+                alt="naginiyogatraining@gmail.com" loading="lazy" width="80" height="80"/></a>
           </div>
         </div>
       </div>
@@ -431,17 +397,13 @@
             strong.
           </p>
           <br />
-          <h3>Take your fitness to the next level!</h3>
+          <h3 >Take your fitness to the next level!</h3>
         </div>
       </div>
     </div>
 
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
-
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+    
+      <div data-include="partials/footer.html"></div>
+    
+</body>
 </html>

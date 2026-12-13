@@ -3,9 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nagini</title>
+    <title>Personal Training in Reading | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="1:1 personal training in Reading. Strength, mobility and body composition coaching tailored to you. Book online." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Personal Training in Reading | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="1:1 personal training in Reading. Strength, mobility and body composition coaching tailored to you. Book online." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/ptcoach01.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@1,500&display=swap"
+      rel="stylesheet"
+    />
+  <link
       href="https://assets.calendly.com/assets/external/widget.css"
       rel="stylesheet"
     />
@@ -14,43 +29,13 @@
       type="text/javascript"
       async
     ></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body class="inter-textfamily">
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines"><span></span> </span>
-
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipies.html">Recipies</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
     <div class="gray header"></div>
     <div class="gray flex graywrapper">
-      <img class="ptcoachimgorder" src="./pic/ptcoach01.jpg" alt="coach" />
+      <img width="512" height="768" class="ptcoachimgorder" src="./pic/ptcoach01.jpg" alt="coach" loading="lazy"/>
 
       <div class="transparenttextdecoration-margin">
         <p>
@@ -68,7 +53,7 @@
         </p>
         <div class="company-group">
           <div class="company">
-            <h2>Premium Personal Training</h2>
+            <h1>Premium Personal Training</h1>
             <p>NO GYM MEMBERSHIP IS REQUIRED!</p>
             <p>
               Location: The Atrium Health Club, Scours Ln, <br />Reading RG30
@@ -78,26 +63,16 @@
             <div class="btn-group">
               <div class="button">
                 <a
-                  href=""
-                  onclick="
-                    Calendly.initPopupWidget({
-                      url: 'https://calendly.com/eudoxia87/free-pt-consultation',
-                    });
-                    return false;
-                  "
+                  href="https://calendly.com/eudoxia87"
+                  data-calendly="https://calendly.com/eudoxia87/free-pt-consultation"
                   >Get Started</a
                 >
               </div>
 
               <div class="button">
                 <a
-                  href=""
-                  onclick="
-                    Calendly.initPopupWidget({
-                      url: 'https://calendly.com/eudoxia87/1-1-personal-trainining',
-                    });
-                    return false;
-                  "
+                  href="https://calendly.com/eudoxia87"
+                  data-calendly="https://calendly.com/eudoxia87/1-1-personal-trainining"
                   >1:1 Session</a
                 >
               </div>
@@ -140,19 +115,14 @@
         <p class="oblique-text">Enjoy discounted Personal Training</p>
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87"
+            data-calendly="https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session"
             >introductory offer</a
           >
         </div>
         <a href="./tou.html">*Terms of Service</a>
       </div>
-      <img src="./pic/ptcoach01.jpg" alt="coach" />
+      <img width="512" height="768" src="./pic/ptcoach01.jpg" alt="coach" loading="lazy"/>
     </div>
     <!-- personal training benefits container -->
     <div class="gray flex graywrapper">
@@ -218,14 +188,9 @@
           Packages, and other Special Offers
         </h2>
       </div>
-      <img src="./pic/ptcoach.jpg" alt="coach" />
+      <img width="512" height="768" src="./pic/ptcoach.jpg" alt="coach" loading="lazy"/>
     </div>
 
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+    <div data-include="partials/footer.html"></div>
+</body>
 </html>

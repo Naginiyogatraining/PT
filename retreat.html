@@ -3,43 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Retreat</title>
+    <title>Yoga Retreats | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Yoga retreats with Nagini Yoga. Enquire about upcoming yoga holidays focused on rest, movement and wellbeing." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yoga Retreats | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Yoga retreats with Nagini Yoga. Enquire about upcoming yoga holidays focused on rest, movement and wellbeing." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/yogapose3.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines">
-          <span></span>
-        </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipies.html">Recipies</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
     <div class="yogaholiday-wrapper">
       <div class="flex yogaholiday-card1">
         <div>
-          <img src="./pic/yogapose3.jpg" alt="yoga pose" />
+          <img width="900" height="600" src="./pic/yogapose3.jpg" alt="yoga pose" loading="lazy"/>
         </div>
         <div class="yogaholidaytext1">
-          <h2>Yoga Retreat</h2>
+          <h1>Yoga Retreat</h1>
           <p>Check it later for upcoming Yoga Holidays</p>
         </div>
       </div>
@@ -52,19 +38,20 @@
             enhance your well-being. Enquire now to embark on your journey to
             inner peace.
           </p>
+          <div class="button">
+            <a
+              href="mailto:naginiyogatraining@gmail.com?subject=Yoga%20Retreat%20Enquiry"
+              >Request more information</a
+            >
+          </div>
         </div>
         <div>
-          <img src="./pic/yogapose4.jpg" alt="yoga pose" />
+          <img width="900" height="600" src="./pic/yogapose4.jpg" alt="yoga pose" loading="lazy"/>
         </div>
       </div>
     </div>
     
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+    <div data-include="partials/footer.html"></div>
     
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-      </script>
-      </body>
+</body>
 </html>

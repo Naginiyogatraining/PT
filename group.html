@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Services</title>
+    <title>Group Classes &amp; Plans | Nagini Yoga &amp; Personal Training</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="description" content="Group classes and membership plans at Nagini Yoga & Personal Training in Reading. Affordable, motivating and effective." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Group Classes &amp; Plans | Nagini Yoga &amp; Personal Training" />
+    <meta property="og:description" content="Group classes and membership plans at Nagini Yoga &amp; Personal Training in Reading. Affordable, motivating and effective." />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/ptcoach01.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="./style.css" />
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
@@ -14,53 +23,21 @@
       type="text/javascript"
       async
     ></script>
-    <script>
-      const showMore = () => {
-        console.log("div");
-        const div = document.getElementById("shrinkthisdiv");
-        div.classList.toggle("expand-div");
-        const arrow = document.getElementById("arrow-id");
-        arrow.classList.toggle("arrow-class");
-      };
-    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@1,500&display=swap" rel="stylesheet">
   
   </head>
   <body class="inter-textfamily">
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines">
-          <span></span>
-        </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipies.html">Recipies</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div data-include="partials/header.html"></div>
+    <script src="./includes.js"></script>
 
     <div class="xl-text">
-      <h2>Small Group, Big Results</h2>
+      <h1>Small Group, Big Results</h1>
     </div>
 <div class="flex textstyle">
-    <div class="discription">
+    <div class="description">
       
         <h4>The Perfect Blend of Motivation and Personalization</h4>
         <p>
@@ -69,26 +46,11 @@
           drives you to achieve your goals.
         </p>
         <ul>
-          <li>Affordable and Effective:</li>
-          <p>Get the benefits of personal training at a lower cost.</p>
-          <li>Motivating Environment:</li>
-          <p>
-            Surround yourself with people who share similar goals and drive.
-          </p>
-          <li>Personalized Attention:</li>
-          <p>
-            Receive bespoke workout plans and expert guidance, tailored to your
-            fitness level.
-          </p>
-          <li>Small Group Setting:</li>
-          <p>
-            Enjoy a focused experience with a maximum of 7 people per session.
-          </p>
-          <li>Build Friendships:</li>
-          <p>
-            Create lasting relationships with others who are on the same fitness
-            journey.
-          </p>
+          <li><strong>Affordable and Effective:</strong> Get the benefits of personal training at a lower cost.</li>
+          <li><strong>Motivating Environment:</strong> Surround yourself with people who share similar goals and drive.</li>
+          <li><strong>Personalized Attention:</strong> Receive bespoke workout plans and expert guidance, tailored to your fitness level.</li>
+          <li><strong>Small Group Setting:</strong> Enjoy a focused experience with a maximum of 7 people per session.</li>
+          <li><strong>Build Friendships:</strong> Create lasting relationships with others who are on the same fitness journey.</li>
         </ul>
 
         
@@ -100,8 +62,7 @@
           <img
             alt="ClassPass Partner"
             src="https://partners-new.classpass.com/hubfs/ClassPass/badges/ClassPass-CPpartner-black.png"
-            width="200px"
-          />
+            width="200px" loading="lazy"/>
         </a>
       </div>
 </div>
@@ -118,19 +79,14 @@
     <div class="golditem-card-wrapper">
       <!-- ----------------MENOPAUSE START---------------- -->
       <div class="golditem-card">
-        <img src="./pic/menopause.jpg" alt="menopause" />
+        <img width="700" height="400" src="./pic/menopause.jpg" alt="menopause" loading="lazy"/>
 
         <div class="textandbtn">
           <h3>Menopause Support Coaching</h3>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/4-day-menopause-support-coaching',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87"
+              data-calendly="https://calendly.com/eudoxia87/4-day-menopause-support-coaching"
               >Book here</a
             >
           </div>
@@ -184,7 +140,7 @@
       <!-- -----------------------7 day workout plan - card start ---------------------- -->
 
       <div class="golditem-card">
-        <img src="./pic/ewp1.jpg" alt="everfitapp" />
+        <img width="700" height="400" src="./pic/ewp1.jpg" alt="everfitapp" loading="lazy"/>
 
         <div class="textandbtn">
           <div>
@@ -199,7 +155,7 @@
         </div>
 
         <div id="arrow-id">
-          <button onclick="showMore()" class="arrowStyle">
+          <button data-showmore class="arrowStyle">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
               <!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
               <path
@@ -272,7 +228,7 @@
               <a
                 target="_blank"
                 href="https://www.instagram.com/naginiyogatraining"
-                >@naginiyogatraining</a
+                 rel="noopener">@naginiyogatraining</a
               >
             </p>
             <a href="./tou.html">*Terms of Service</a>
@@ -282,20 +238,15 @@
       <!-- -----------------------7 day workout plan - card end ---------------------- -->
 
       <div class="golditem-card">
-        <img src="./pic/strength1.jpg" alt="dumbellrow" />
+        <img width="700" height="400" src="./pic/strength1.jpg" alt="dumbellrow" loading="lazy"/>
 
         <div class="textandbtn">
           <h3>Kettlebell Workout 45 min. Group Class</h3>
 
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/kettlebell-workout',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87"
+              data-calendly="https://calendly.com/eudoxia87/kettlebell-workout"
               >Book Here</a
             >
           </div>
@@ -318,7 +269,7 @@
       <!-- -----------card end----------------- -->
 
       <div class="golditem-card">
-        <img src="./pic/kettlebell30.jpg" alt="30day Challenge" />
+        <img width="700" height="400" src="./pic/kettlebell30.jpg" alt="30day Challenge" loading="lazy"/>
 
         <div class="textandbtn">
           <div>
@@ -364,7 +315,7 @@
           Good luck with the program and be sure to keep me updated on your
           progress via instagram
           <a target="_blank" href="https://www.instagram.com/naginiyogatraining"
-            >@naginiyogatraining</a
+             rel="noopener">@naginiyogatraining</a
           >
           <a href="./tou.html">*Terms of Service</a>
         </p>
@@ -372,7 +323,7 @@
 
       <!-- <div class="golditem-card">
           <div>
-            <img src="./pic/strenght1.jpg" alt="sinclinepushup"/>
+            <img src="./pic/strength1.jpg" alt="sinclinepushup" loading="lazy" width="700" height="400"/>
           </div>
           <div class="goldcard-text">
             <h3>Park Sessions</h3>
@@ -380,7 +331,7 @@
               <p class="oblique-text">Book your FREE consultation</p>
               <div>
                 <div class="button">
-                  <a href="" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/eudoxia87/consultation'});return false;">Book here</a>
+                  <a href="https://calendly.com/eudoxia87" data-calendly="https://calendly.com/eudoxia87/consultation">Book here</a>
                 </div>
               </div>
             </div>
@@ -447,13 +398,8 @@
         </p>
       </div>
     </div>
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
-  <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+</body>
+  <div data-include="partials/footer.html"></div>
 
   <style>
     #shrinkthisdiv {
