@@ -1,0 +1,11 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+
+# temp / build artifacts
+*.tmp
+*.bak
+node_modules/
