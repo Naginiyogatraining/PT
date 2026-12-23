@@ -25,7 +25,7 @@
 
   <body class="inter-textfamily">
     <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
+      <div class="lines-button">
         <span class="lines"><span></span> </span>
 
         <div>
@@ -39,10 +39,10 @@
                   <a href="./training.html">Training Types</a>
                 </li>
                 <li class="menu-item">
-                  <a href="./recipes.html">recipes</a>
+                  <a href="./recipes.html">Recipes</a>
                 </li>
                 <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
+                  <a href="./retreat.html">Yoga Retreat</a>
                 </li>
               </ul>
             </div>
@@ -153,25 +153,15 @@
         <div class="btn-group">
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/yoga',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/yoga"
+              data-calendly="popup"
               >The Atrium Health Club</a
             >
           </div>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/in-home-1-2-1-class',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/in-home-1-2-1-class"
+              data-calendly="popup"
               >In Home 1-2-1</a
             >
           </div>
@@ -195,25 +185,15 @@
         <div class="btn-group">
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/pilates',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/pilates"
+              data-calendly="popup"
               >The Atrium Health Club</a
             >
           </div>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/in-home-1-2-1-class',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/in-home-1-2-1-class"
+              data-calendly="popup"
               >In Home 1-2-1</a
             >
           </div>
@@ -223,10 +203,6 @@
 
     <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
+    <script src="./script.js"></script>
   </body>
 </html>

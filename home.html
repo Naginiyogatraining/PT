@@ -27,7 +27,7 @@
   <body class="inter-textfamily">
     <header>
       <div class="mobile-menu-button">
-        <div class="lines-button" onclick="buttonToggle(this)">
+        <div class="lines-button">
           <span class="lines"><span></span> </span>
         </div>
         <div>
@@ -41,10 +41,10 @@
                   <a href="./training.html">Training Types</a>
                 </li>
                 <li class="menu-item">
-                  <a href="./recipes.html">recipes</a>
+                  <a href="./recipes.html">Recipes</a>
                 </li>
                 <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
+                  <a href="./retreat.html">Yoga Retreat</a>
                 </li>
               </ul>
             </div>
@@ -100,13 +100,8 @@
           </p>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session"
+              data-calendly="popup"
               >introductory offer</a
             >
           </div>
@@ -184,20 +179,11 @@
       <div class="btn-group">
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/free-pt-consultation',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87/free-pt-consultation"
+            data-calendly="popup"
             >The Atrium Health Club
           </a>
         </div>
-        <!-- <div class="button">
-                <a href=""onclick="Calendly.initPopupWidget({url: 'https://calendly.com/eudoxia87/consultation',});return false;">Outdoor
-                </a>
-              </div> -->
       </div>
     </div>
     <!-- consultation container end     -->
@@ -425,10 +411,6 @@
 
     <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
+    <script src="./script.js"></script>
   </body>
 </html>

@@ -14,15 +14,6 @@
       type="text/javascript"
       async
     ></script>
-    <script>
-      const showMore = () => {
-        console.log("div");
-        const div = document.getElementById("shrinkthisdiv");
-        div.classList.toggle("expand-div");
-        const arrow = document.getElementById("arrow-id");
-        arrow.classList.toggle("arrow-class");
-      };
-    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,7 +24,7 @@
   </head>
   <body class="inter-textfamily">
     <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
+      <div class="lines-button">
         <span class="lines">
           <span></span>
         </span>
@@ -50,7 +41,7 @@
                 <a href="./recipes.html">Recipes</a>
               </li>
               <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreart</a>
+                <a href="./retreat.html">Yoga Retreat</a>
               </li>
             </ul>
           </div>
@@ -141,13 +132,8 @@
           <h3>Menopause Support Coaching</h3>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/4-day-menopause-support-coaching',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/4-day-menopause-support-coaching"
+              data-calendly="popup"
               >Book here</a
             >
           </div>
@@ -216,7 +202,7 @@
         </div>
 
         <div id="arrow-id">
-          <button onclick="showMore()" class="arrowStyle">
+          <button class="arrowStyle">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
               <!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
               <path
@@ -306,13 +292,8 @@
 
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/kettlebell-workout',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/kettlebell-workout"
+              data-calendly="popup"
               >Book Here</a
             >
           </div>
@@ -397,7 +378,7 @@
               <p class="oblique-text">Book your FREE consultation</p>
               <div>
                 <div class="button">
-                  <a href="" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/eudoxia87/consultation'});return false;">Book here</a>
+                  <a href="https://calendly.com/eudoxia87/consultation" data-calendly="popup">Book here</a>
                 </div>
               </div>
             </div>
@@ -464,11 +445,7 @@
         </p>
       </div>
     </div>
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
+    <script src="./script.js"></script>
   </body>
   <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
 
