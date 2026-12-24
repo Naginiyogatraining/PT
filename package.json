@@ -12,6 +12,7 @@
     "test:dist": "node test/dist-gate.cjs"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "vite": "^7.3.8"
   }
 }

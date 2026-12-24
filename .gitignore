@@ -10,3 +10,5 @@ desktop.ini
 *.bak
 node_modules/
 dist/
+test-results/
+playwright-report/
