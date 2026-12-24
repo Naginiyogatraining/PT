@@ -1,123 +1,114 @@
 .mobile-menu-button {
-    height: 60px;
-    width: 60px; 
-   padding: 5px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
-    float: right;
-   }
-.lines-button {
-    height: 60px;
-    width: 60px; 
+  height: 60px;
+  width: 60px;
+  padding: 5px;
   display: flex;
-    justify-content: center;
-    align-items: center;
-   transition: .3s;
-    /* Panel #menu is a sibling at z-index 2; the button must stay above it
-       so the X stays visible and clickable when the menu is open. */
-    z-index: 3;
-    position: fixed;
-    background-color: rgba(255, 255, 255, 0.3);
-    border-radius: 5px;
-    /* button UA-style reset (Phase 3: .lines-button is now a <button>) */
-    border: 0;
-    padding: 0;
-    margin: 0;
-    font: inherit;
-    color: inherit;
-    cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  float: right;
+}
+.lines-button {
+  height: 60px;
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: .3s;
+  /* Panel #menu is a sibling at z-index 2; the button must stay above it
+     so the X stays visible and clickable when the menu is open. */
+  z-index: 3;
+  position: fixed;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  /* button UA-style reset (Phase 3: .lines-button is now a <button>) */
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
 }
 .lines-button:focus-visible {
-    outline: 3px solid #c4a668;
-    outline-offset: 2px;
+  outline: 3px solid #c4a668;
+  outline-offset: 2px;
 }
 .lines-button .lines {
-    position: relative;
-    vertical-align: middle;
+  position: relative;
+  vertical-align: middle;
 }
 .lines-button .lines:before {
-    top: 8px; 
-    
-    /* px a kozepso folott */
+  top: 8px;
+  /* px a kozepso folott */
 }
 .lines-button .lines:after {
-    top: -8px;
-    /* 5px a kozepso alatt */
+  top: -8px;
+  /* 5px a kozepso alatt */
 }
 .lines-button .lines:before, .lines-button .lines:after, .lines-button .lines>span {
-    content: '';
-    left: 0;
-    position: absolute;
-    transition: top .3s .6s ease-in-out,transform .3s ease-in-out;
-    transform-origin: 20px center;
-    background-color: black;
+  content: '';
+  left: 0;
+  position: absolute;
+  transition: top .3s .6s ease-in-out,transform .3s ease-in-out;
+  transform-origin: 20px center;
+  background-color: black;
 }
 .lines-button .lines, .lines-button .lines:before, .lines-button .lines:after, .lines-button .lines>span {
-    border-radius: 5px;
-    display: inline-block;
-    height: 4px;
-    width: 40px;
+  border-radius: 5px;
+  display: inline-block;
+  height: 4px;
+  width: 40px;
 }
 .lines-button.toggle .lines>span {
-    transform: translateY(-50%);
-    top: 50%;
-    display: none;
-    
+  transform: translateY(-50%);
+  top: 50%;
+  display: none;
 }
 .lines-button.toggle .lines:before {
-    transform: rotate3d(0,0,1,45deg);
-    z-index: 2;
-    background-color: white;
+  transform: rotate3d(0,0,1,45deg);
+  z-index: 2;
+  background-color: white;
 }
 .lines-button.toggle .lines:after {
-    transform: rotate3d(0,0,1,-45deg);
-    z-index: 2;
-    background-color: white;
-    
+  transform: rotate3d(0,0,1,-45deg);
+  z-index: 2;
+  background-color: white;
 }
 .lines-button.toggle .lines:before, .lines-button.toggle .lines:after {
-    transition: top .3s ease-in-out,transform .3s .5s ease-in-out;
-    top: 0;
-    
+  transition: top .3s ease-in-out,transform .3s .5s ease-in-out;
+  top: 0;
 }
 .lines-button.toggle + #menu {
-    display: flex;
-}  
+  display: flex;
+}
 #menu {
-    display: none;
-    text-align: center;
-    justify-content: center;
-    /* Phase 3: #menu moved out of the (fixed) .lines-button and is now a
-       <nav> sibling. Re-anchored as fixed with the same viewport box the
-       old absolute offsets produced: button top:5px - 50px = -45px,
-       button right edge (5px inset) + 5px = flush right. */
-    position: fixed;
-    top: -45px;
-    right: 0;
-    z-index: 2;
-    padding: 200px 0px;
-    background-color: rgb(25 31 52 / 96%);
-    font-weight: 300;
-    width: 100vw;
-    
+  display: none;
+  text-align: center;
+  justify-content: center;
+  /* Phase 3: #menu moved out of the (fixed) .lines-button and is now a
+     <nav> sibling. Re-anchored as fixed with the same viewport box the
+     old absolute offsets produced: button top:5px - 50px = -45px,
+     button right edge (5px inset) + 5px = flush right. */
+  position: fixed;
+  top: -45px;
+  right: 0;
+  z-index: 2;
+  padding: 200px 0px;
+  background-color: rgb(25 31 52 / 96%);
+  font-weight: 300;
+  width: 100vw;
 }
 .menu-list li {
-    list-style: none;
-    padding: 40px;
-}    
-.menu-list ul {
-    /* margin: 50px;     */
-}    
+  list-style: none;
+  padding: 40px;
+}
 .menu-list a {
-    text-decoration: none;
-    line-height: normal;
-    font-size: 20px;
-    cursor: pointer;
-    text-transform: uppercase
-  }
-
+  text-decoration: none;
+  line-height: normal;
+  font-size: 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
 .menu-list a:link,
 .menu-list a:visited,
 .menu-list a:focus {
@@ -125,10 +116,8 @@
   padding: 40px;
 }
 .menu-list a:hover {
-    /* background: rgb(208, 206, 185); */
-    color:grey;
+  color:grey;
 }
 .menu-list a:active {
-    /* background: rgb(42, 81, 139); */
-    color:grey;
-  }
+  color:grey;
+}
