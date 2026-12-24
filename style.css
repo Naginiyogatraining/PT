@@ -688,9 +688,7 @@ footer {
 }
 @media (max-width: 1000px) {
   h1,
-  h2 {
-    font-size: 2rem;
-  }
+  h2,
   h1.page-title {
     font-size: 2rem;
   }
@@ -708,7 +706,9 @@ footer {
   .yogalates-wrapper {
     flex-direction: column;
   }
-  .index img {
+  .index img,
+  .golditem-card,
+  .training-card {
     width: 100%;
   }
   .strech100vh {
@@ -719,9 +719,6 @@ footer {
   }
   .cpp_yoga img {
     width: 120px;
-  }
-  .golditem-card {
-    width: 100%;
   }
   .bluemandala,
   .services_wrapper {
@@ -767,9 +764,6 @@ footer {
     background-color: #0651a100;
     padding: 0px;
     margin: 20px 20px;
-  }
-  .training-card {
-    width: 100%;
   }
   .yoga-page-intro,
   .lgcfoodprep {
