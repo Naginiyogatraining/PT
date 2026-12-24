@@ -15,10 +15,23 @@
     justify-content: center;
     align-items: center;
    transition: .3s;
-    z-index: 2;
+    /* Panel #menu is a sibling at z-index 2; the button must stay above it
+       so the X stays visible and clickable when the menu is open. */
+    z-index: 3;
     position: fixed;
     background-color: rgba(255, 255, 255, 0.3);
     border-radius: 5px;
+    /* button UA-style reset (Phase 3: .lines-button is now a <button>) */
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+.lines-button:focus-visible {
+    outline: 3px solid #c4a668;
+    outline-offset: 2px;
 }
 .lines-button .lines {
     position: relative;
@@ -69,17 +82,22 @@
     top: 0;
     
 }
-.lines-button.toggle #menu {
+.lines-button.toggle + #menu {
     display: flex;
 }  
 #menu {
     display: none;
     text-align: center;
     justify-content: center;
-    position: absolute;
+    /* Phase 3: #menu moved out of the (fixed) .lines-button and is now a
+       <nav> sibling. Re-anchored as fixed with the same viewport box the
+       old absolute offsets produced: button top:5px - 50px = -45px,
+       button right edge (5px inset) + 5px = flush right. */
+    position: fixed;
+    top: -45px;
+    right: 0;
+    z-index: 2;
     padding: 200px 0px;
-    right: -5px;
-    top: -50px;
     background-color: rgb(25 31 52 / 96%);
     font-weight: 300;
     width: 100vw;

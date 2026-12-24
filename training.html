@@ -4,35 +4,57 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blog</title>
+    <meta name="description" content="Home and gym workout programmes in Reading: personal training, yoga, pilates and group classes structured around your goals." />
+    <link rel="canonical" href="https://naginiyogatraining.github.io/PT/training.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nagini Yoga &amp; Personal Training" />
+    <meta property="og:title" content="Training Types – Nagini" />
+    <meta property="og:description" content="Home and gym workout programmes in Reading: personal training, yoga, pilates and group classes structured around your goals." />
+    <meta property="og:url" content="https://naginiyogatraining.github.io/PT/training.html" />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Training Types – Nagini" />
+    <meta name="twitter:description" content="Home and gym workout programmes in Reading: personal training, yoga, pilates and group classes structured around your goals." />
+    <meta name="twitter:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
     <link rel="stylesheet" href="./style.css" />
   </head>
 
   <body>
-    <div class="mobile-menu-button">
-      <div class="lines-button">
+    <a class="skip-link" href="#main">Skip to main content</a>
+        <div class="mobile-menu-button">
+      <button
+        class="lines-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Open menu"
+      >
         <span class="lines">
           <span></span>
         </span>
-        <div id="menu">
-          <div class="menu-list">
-            <ul>
-              <li class="menu-item">
-                <a href="./home.html">Home</a>
-              </li>
-              <li class="menu-item">
-                <a href="./training.html">Training Types</a>
-              </li>
-              <li class="menu-item">
-                <a href="./recipes.html">Recipes</a>
-              </li>
-              <li class="menu-item">
-                <a href="./retreat.html">Yoga Retreat</a>
-              </li>
-            </ul>
-          </div>
+      </button>
+      <nav id="menu" aria-label="Main">
+        <div class="menu-list">
+          <ul>
+            <li class="menu-item">
+              <a href="./home.html">Home</a>
+            </li>
+            <li class="menu-item">
+              <a href="./training.html">Training Types</a>
+            </li>
+            <li class="menu-item">
+              <a href="./recipes.html">Recipes</a>
+            </li>
+            <li class="menu-item">
+              <a href="./retreat.html">Yoga Retreat</a>
+            </li>
+          </ul>
         </div>
-      </div>
+      </nav>
     </div>
+    <main id="main">
     <div class="blue card-text">
       <h1>Methods of Training</h1>
       <p>
@@ -49,7 +71,7 @@
 
     <div class="flex blue">
       <div class="training-card">
-        <img src="./pic/t2.jpg" alt="mc" />
+        <img src="./pic/t2.jpg" alt="Person stretching outdoors by a lake" />
         <div class="textstyle">
           <h3>CARDIOVASCULAR TRAINING</h3>
           <p>
@@ -79,7 +101,7 @@
       </div>
 
       <div class="training-card">
-        <img src="./pic/t3.jpg" alt="yoga pose" />
+        <img src="./pic/t3.jpg" alt="Person practising yoga" />
         <div class="textstyle">
           <h3>WEIGHT TRAINING</h3>
           <p>
@@ -105,7 +127,7 @@
       </div>
 
       <div class="training-card">
-        <img src="./pic/t1.jpg" alt="yoga pose" />
+        <img src="./pic/t1.jpg" alt="Person practising yoga" />
         <div class="textstyle">
           <h3>FLEXIBILITY TRAINING</h3>
           <p>
@@ -156,7 +178,8 @@
     </div>
 
     
-      <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+      </main>
+    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
     
     <script src="./script.js"></script>
   </body>

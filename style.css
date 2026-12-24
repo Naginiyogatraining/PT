@@ -154,6 +154,12 @@ h1 {
 h2 {
   font-size: 2.5rem;
 }
+/* Page titles promoted h2 -> h1 keep their previous inherited look */
+h1.page-title {
+  font-family: inherit;
+  font-weight: inherit;
+  font-size: 2.5rem;
+}
 h3 {
   font-size: 2rem;
 }
@@ -232,6 +238,7 @@ li {
   position: absolute;
   z-index: 1;
 }
+.xl-text h1,
 .xl-text h2 {
   font-size: 3.5rem;
 }
@@ -692,6 +699,12 @@ footer {
   h2 {
     font-size: 2rem;
   }
+  h1.page-title {
+    font-size: 2rem;
+  }
+  .xl-text h1.page-title {
+    font-size: 3.5rem;
+  }
   h3,
   h4 {
     font-size: 1.5rem;
@@ -794,4 +807,19 @@ footer {
      padding-left: 190px;
     padding-top: 55px;
   }
+}
+
+/* Skip link (accessibility): visually hidden until it receives focus. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 999;
+  padding: 0.5rem 1rem;
+  background: #25384f;
+  color: #ffffff;
+}
+
+.skip-link:focus {
+  left: 0;
 }

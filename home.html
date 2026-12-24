@@ -4,6 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home</title>
+    <meta name="description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <link rel="canonical" href="https://naginiyogatraining.github.io/PT/home.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nagini Yoga &amp; Personal Training" />
+    <meta property="og:title" content="Nagini – Personal Training and Yoga in Reading" />
+    <meta property="og:description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <meta property="og:url" content="https://naginiyogatraining.github.io/PT/home.html" />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nagini – Personal Training and Yoga in Reading" />
+    <meta name="twitter:description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <meta name="twitter:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
     <link rel="stylesheet" href="./style.css" />
 
     <link
@@ -25,34 +39,40 @@
   </head>
 
   <body class="inter-textfamily">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header>
-      <div class="mobile-menu-button">
-        <div class="lines-button">
+            <div class="mobile-menu-button">
+        <button
+          class="lines-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Open menu"
+        >
           <span class="lines"><span></span> </span>
-        </div>
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipes.html">Recipes</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreat</a>
-                </li>
-              </ul>
-            </div>
+        </button>
+        <nav id="menu" aria-label="Main">
+          <div class="menu-list">
+            <ul>
+              <li class="menu-item">
+                <a href="./home.html">Home</a>
+              </li>
+              <li class="menu-item">
+                <a href="./training.html">Training Types</a>
+              </li>
+              <li class="menu-item">
+                <a href="./recipes.html">Recipes</a>
+              </li>
+              <li class="menu-item">
+                <a href="./retreat.html">Yoga Retreat</a>
+              </li>
+            </ul>
           </div>
-        </div>
+        </nav>
       </div>
       <div class="gray header"></div>
     </header>
+    <main id="main">
     <div class="gray coach__wrapper">
       <div class="transparenttextdecoration">
         <h1>Meet your coach</h1>
@@ -110,7 +130,7 @@
         <img
           class="goldframeforimg"
           src="./pic/coach.1000x1000px.jpg"
-          alt="image from instructor"
+          alt="Eudoxia Hannl, personal trainer based in Reading"
         />
       </div>
     </div>
@@ -156,7 +176,7 @@
         </div>
         <div>
           <a href="./secabodycompositionanalysis.html">
-            <img src="./pic/b&w-seca.jpg" alt="seca" />
+            <img src="./pic/b&w-seca.jpg" alt="seca body composition analyzer" />
             <h2>Body Composition</h2>
           </a>
         </div>
@@ -193,10 +213,10 @@
       <div class="yb-wrapper">
         <div class="ybimg-wrapper">
           <div class="yp1">
-            <img class="yp" src="./pic/y2.jpg" alt="yoga pose" />
+            <img class="yp" src="./pic/y2.jpg" alt="Person practising yoga" />
           </div>
           <div class="yp2">
-            <img class="yp" src="./pic/y1.jpg" alt="yoga pose" />
+            <img class="yp" src="./pic/y1.jpg" alt="Person practising yoga" />
           </div>
         </div>
 
@@ -291,12 +311,12 @@
         <div class="smallicons">
           <div>
             <a href="https://www.facebook.com/profile.php?id=61573713380263">
-              <img class="tiny" src="./pic/fb.jpg" />
+              <img class="tiny" src="./pic/fb.jpg" alt="Facebook" />
             </a>
           </div>
           <div>
             <a
-              target="_blank"
+              target="_blank" rel="noopener"
               href="https://www.instagram.com/naginiyogatraining"
             >
               <img class="tiny" src="./pic/insta-1.jpg" alt="instagram" />
@@ -307,7 +327,7 @@
               <img
                 class="tiny"
                 src="./pic/whatsapp.jpg"
-                alt="tel:+447490691251"
+                alt="WhatsApp"
               />
             </a>
           </div>
@@ -409,6 +429,7 @@
       </div>
     </div>
 
+    </main>
     <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
 
     <script src="./script.js"></script>
