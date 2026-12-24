@@ -1,11 +1,32 @@
+/* ========================================================================== Nagini PT — style.css
+   Phase 4 reorganisation: commented sections, :root palette vars, dead rules
+   removed. Rendered output is unchanged (pixel-diff gated); rule order is
+   preserved wherever selectors could tie on specificity.
+   ========================================================================== */
+
 @import url("./menu.css");
 @import url("./formcarry-container.css");
 
-/* RESET */
-/* http://meyerweb.com/eric/tools/css/reset/ 
-   v2.0 | 20110126
+/* ========================================================================== PALETTE
+   The owner's live colours, exactly as this CSS has always rendered them —
+   the vars are naming/semantics only, not a re-brand. (The brand-palette
+   file's rgb(0 29 109) no longer appears anywhere after Phases 2-3.)
+   ========================================================================== */
+:root {
+  --navy: #0c1f36; /* main dark navy: links, .button, .gold text, .highliht */
+  --ink-navy: rgb(14 43 85); /* text navy: .xl-text, square list bullets */
+  --footer-navy: #1b405e; /* footer background */
+  --skip-navy: #25384f; /* skip-link background */
+  --gold: #c79e52; /* .gold and .golditem-card backgrounds */
+  --gold-frame: #c4a668; /* .goldframeforimg border */
+  --blue: #7faecb; /* .blue background (.blue-transparent keeps its own alpha) */
+  --gray: #a6a6a6; /* .yogaholidaytext2 background */
+}
+
+/* ========================================================================== BASE & RESET
+   Meyer web reset v2.0 — http://meyerweb.com/eric/tools/css/reset/
    License: none (public domain)
-*/
+   ========================================================================== */
 
 html,
 body,
@@ -108,10 +129,6 @@ nav,
 section {
   display: block;
 }
-.header {
-  height: 100px;
-  row-gap: 18px;
-}
 body {
   line-height: 1.5;
 }
@@ -134,9 +151,9 @@ table {
   border-collapse: collapse;
   border-spacing: 0;
 }
-.float-r {
-  float: right;
-}
+
+/* ========================================================================== TYPOGRAPHY
+   ========================================================================== */
 .inter-textfamily {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
@@ -170,50 +187,36 @@ h4 {
   text-underline-offset: 10px;
 }
 a {
-  color: #0c1f36;
+  color: var(--navy);
   text-decoration: none;
 }
 li {
   list-style: none;
   padding-left: 0px;
 }
-/* INDEX html */
-.indexbasedecoration {
-  padding: 40px;
-}
-.index,
-.home-coachoffer {
-  display: flex;
-  gap: 20px;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.index img {
-  margin: 20px;
-  width: 50%; /* makes the image as wide as its container, and will scale up and down */
-  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
-}
-/* INDEX END */
-.basedecoration {
-  padding: 10px;
-}
-.blackaddvert {
-  display: flex;
-  padding: 10px;
-  background-color: #000000;
-  color: white;
-  text-align: center;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.blackaddvert img {
-  display: none;
-}
 
-.foodimgsize img,
-.recipe img {
-  height: 300px;
-  width: auto;
+/* ========================================================================== LAYOUT & UTILITIES
+   ========================================================================== */
+.header {
+  height: 100px;
+  row-gap: 18px;
+}
+.float-r {
+  float: right;
+}
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
+.smallicons {
+  display: flex;
+  gap: 5px;
+  padding: 20px 0;
+}
+.tiny {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
 }
 .textandbtn {
   display: flex;
@@ -227,24 +230,74 @@ li {
   flex-wrap: wrap;
   justify-content: space-around;
 }
+.blackaddvert {
+  display: flex;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+.blackaddvert img {
+  display: none;
+}
+.button {
+  background-color: var(--navy);
+  border: 2px solid white;
+  border-radius: 15px;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 0.5rem 0.5rem 3px);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 10px;
+  padding: 2px 15px 2px 15px;
+  /* min-height: fit-content;
+  max-width: fit-content; */
+  justify-self: center;
+  overflow: hidden;
+}
+.button a {
+  color: white;
+}
+.button a:hover {
+  background-color: #000000;
+}
+.review-button {
+  border-width: 2px;
+  border-radius: 4px;
+  line-height: 18px;
+  padding: 8px 20px;
+  font-style: normal;
+  font-weight: 700;
+  text-transform: none;
+  background-color: yellow;
+  transform: scale(1.1);
+  text-align: center;
+  justify-self: center;
+  justify-content: center; /* Horizontally centers */
+  align-items: center; /* Vertically centers */
+}
+.arrow-height {
+  height: 50px;
+  width: 100%;
+}
+.arrow-class {
+  transform: rotate(180deg);
+  width: 50px;
+  height: 50px;
+  float: right;
+}
+.arrowStyle {
+  background: none;
+  transform: rotate(180deg);
+  border: 0;
+  width: 50px;
+  height: 50px;
+  float: right;
+}
 
-/* TEXTDECORATION */
-.xl-text {
-  color:rgb(14 43 85);
-  text-shadow: 3px 3px 4px rgb(5, 5, 5);
-  padding-left: 20px;
-}
-.xl-text > div {
-  position: absolute;
-  z-index: 1;
-}
-.xl-text h1,
-.xl-text h2 {
-  font-size: 3.5rem;
-}
-.page100vh {
-  height: 100vh; /*energyballs.htm strech to full screen */
-}
+/* ========================================================================== TEXT & DECORATION
+   ========================================================================== */
 .texaligncenter {
   text-align: center;
 }
@@ -280,110 +333,34 @@ li {
 }
 .highliht {
   color: white;
-  background-color: #0c1f36;
+  background-color: var(--navy);
   font-size: 1.5rem;
   border-radius: 30px;
   padding: 5px 20px;
 }
-
-.center-text {
-  flex-basis: 100%;
-}
-
 .oblique-text {
   font-style: oblique;
   font-weight: 500;
 }
 
-.flex {
-  display: flex;
-  /* justify-self: center; */
+/* ========================================================================== HERO / SPLASH TEXT (index)
+   ========================================================================== */
+.xl-text {
+  color: var(--ink-navy);
+  text-shadow: 3px 3px 4px rgb(5, 5, 5);
+  padding-left: 20px;
 }
-.smallicons {
-  display: flex;
-  gap: 5px;
-  padding: 20px 0;
+.xl-text > div {
+  position: absolute;
+  z-index: 1;
 }
-.tiny {
-  width: 40px;
-  height: 40px;
-  margin: 5px;
-}
-.goldframeforimg {
-  border: 5px solid #c4a668;
-  border-radius: 20px;
-  /* width: 100%; */
-  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+.xl-text h1,
+.xl-text h2 {
+  font-size: 3.5rem;
 }
 
-.align-center {
-  height: 100%;
-  align-items: center;
-}
-
-.links {
-  display: flex;
-  column-gap: 40px;
-  text-transform: uppercase;
-}
-.links a {
-  color: white;
-  text-decoration: none;
-}
-.links a:hover {
-  color: black;
-  transition: 0.3s;
-}
-.links a:active {
-  color: grey;
-}
-.btn {
-  border: none;
-  background: #c79e52;
-  padding: 12px 30px;
-  margin: 10px;
-  border-radius: 30px;
-  font-weight: bold;
-
-  transition: 0.4s;
-  cursor: pointer;
-}
-.button {
-  background-color: #0c1f36;
-  border: 2px solid white;
-  border-radius: 15px;
-  filter: drop-shadow(rgba(0, 0, 0, 0.781) 0.5rem 0.5rem 3px);
-  text-transform: uppercase;
-  font-weight: 600;
-  margin: 10px;
-  padding: 2px 15px 2px 15px;
-  /* min-height: fit-content;
-  max-width: fit-content; */
-  justify-self: center;
-  overflow: hidden;
-}
-.review-button {
-  border-width: 2px;
-  border-radius: 4px;
-  line-height: 18px;
-  padding: 8px 20px;
-  font-style: normal;
-  font-weight: 700;
-  text-transform: none;
-  background-color: yellow;
-  transform: scale(1.1);
-  text-align: center;
-  justify-self: center;
-  justify-content: center; /* Horizontally centers */
-  align-items: center; /* Vertically centers */
-}
-.button a {
-  color: white;
-}
-.button a:hover {
-  background-color: #000000;
-}
-
+/* ========================================================================== COLOUR & BACKGROUND HELPERS
+   ========================================================================== */
 .services_wrapper {
   background-color: black;
   color: white;
@@ -413,59 +390,46 @@ li {
   text-shadow: 2px 2px black;
 }
 .blue {
-  background-color: #7faecb;
+  background-color: var(--blue);
 }
 .gold {
-  background-color: #c79e52;
-  color: #0c1f36;
+  background-color: var(--gold);
+  color: var(--navy);
 }
 .blue-transparent {
   background-color: #7faecbda;
 }
-.seca-wrapper {
+.goldframeforimg {
+  border: 5px solid var(--gold-frame);
+  border-radius: 20px;
+  /* width: 100%; */
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+/* ========================================================================== INDEX & HOME
+   ========================================================================== */
+.indexbasedecoration {
+  padding: 40px;
+}
+.index,
+.home-coachoffer {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
 }
-.secatextandimg {
-  width: 80%;
-}
-.seca-wrapper img {
-  max-width: 700px; /* makes the image scale down if it has to, but never scale up to be larger than its real size. use: px, fit-content, % */
-}
-
-.seca-wrapper li,
-.discription li,
-.yoga-page-intro li,
-.backband-wrapper li {
- color:rgb(14 43 85);
-  list-style: square;
-  margin-left: 20px;
-  }
-
-.arrow-height {
-  height: 50px;
-  width: 100%;
-}
-.arrow-class {
-  transform: rotate(180deg);
-  width: 50px;
-  height: 50px;
-  float: right;
-}
-.arrowStyle {
-  background: none;
-  transform: rotate(180deg);
-  border: 0;
-  width: 50px;
-  height: 50px;
-  float: right;
+.index img {
+  margin: 20px;
+  width: 50%; /* makes the image as wide as its container, and will scale up and down */
+  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
 }
 
-.offer {
-  justify-content: end;
-  z-index: 1;
+/* ========================================================================== CARDS & RECIPES
+   ========================================================================== */
+.foodimgsize img,
+.recipe img {
+  height: 300px;
+  width: auto;
 }
 .golditem-card-wrapper,
 .recipe {
@@ -478,7 +442,7 @@ li {
 .golditem-card {
   display: flex;
   flex-direction: column;
-  background-color: #c79e52;
+  background-color: var(--gold);
    /*width: fit-content;    if img size changed the frame width changes too */
 width: 40%;
   border: 5px solid transparent;
@@ -496,16 +460,17 @@ width: 40%;
   /* A kettlebell workout img merete nem egyezik a tobbivel - ezert nincs height */
   object-fit: cover;
 }
-/* //////////////Meet your coach///////////////// */
+
+/* ========================================================================== MEET YOUR COACH
+   ========================================================================== */
 .coach__wrapper img {
   margin: 10px;
   height: 300px;
   width: 300px;
 }
 
-/* /////////////// consultation-container ////////////////// */
-
-/* /////////////// yogabio-container /////javitva///////////// */
+/* ========================================================================== YOGA BIO
+   ========================================================================== */
 .bluemandala {
   background-image: url("./pic/blueM.jpg");
   background-repeat: no-repeat;
@@ -534,8 +499,8 @@ width: 40%;
   filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
 }
 
-/* ////////////////////////////////////////CLASS-container//////// */
-
+/* ========================================================================== CLASSES (class-icons grid)
+   ========================================================================== */
 .classicon-wrapper {
   display: flex;
   flex-wrap: wrap;
@@ -558,8 +523,9 @@ width: 40%;
 .classicon-wrapper img:hover {
   transform: scale(1.1);
 }
-/* /////////////////////////////////////////Prsonal training html */
 
+/* ========================================================================== PERSONAL TRAINING
+   ========================================================================== */
 .graywrapper img {
   width: 30%; /* makes the image as wide as its container, and will scale up and down */
   height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
@@ -575,12 +541,15 @@ width: 40%;
   flex: 1 1;
   padding: 10px;
 }
-/* ///////////////////////////////////////////////workshop */
+
+/* ========================================================================== WORKSHOP
+   ========================================================================== */
 .backband-wrapper {
   padding: 0px 20px 0px 20px;
 }
 
-/* //////////////////////////////////////////////YogaHoliday */
+/* ========================================================================== YOGA HOLIDAYS / RETREAT
+   ========================================================================== */
 .yogaholiday-wrapper {
   display: flex;
   flex-direction: column;
@@ -594,7 +563,7 @@ width: 40%;
   margin-top: 100px;
 }
 .yogaholidaytext2 {
-  background-color: #a6a6a6;
+  background-color: var(--gray);
   z-index: 1;
   padding: 50px 20px;
   margin: 100px -280px 100px 0px;
@@ -609,8 +578,11 @@ width: 40%;
 .training-card img {
   width: 100%;
 }
-/* --------------YOGA CLASS-------------- */
 
+/* ========================================================================== YOGA CLASS (yoga.html)
+   NOTE: .yogalates-wrapper must stay after .bluemandala — yoga.html uses
+   both classes on one element and the later rule's padding wins.
+   ========================================================================== */
 .yogalates-wrapper {
   display: flex;
   padding: 20px;
@@ -626,14 +598,30 @@ width: 40%;
 .yogalates {
   flex: 1 1;
 }
-.groupclass-text {
-  text-align: justify;
-  padding: 40px;
-  margin-top: 250px;
+
+/* ========================================================================== ANALYSIS SECTIONS + SHARED LIST STYLING
+   ========================================================================== */
+.seca-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.seca-wrapper img {
+  max-width: 700px; /* makes the image scale down if it has to, but never scale up to be larger than its real size. use: px, fit-content, % */
 }
 
-/* ////////////////////////////////////////legal-conact-wrapper/////////////////// */
+.seca-wrapper li,
+.discription li,
+.yoga-page-intro li,
+.backband-wrapper li {
+ color:var(--ink-navy);
+  list-style: square;
+  margin-left: 20px;
+  }
 
+/* ========================================================================== LEGAL & CONTACT
+   ========================================================================== */
 .legal {
   display: flex;
   flex-wrap: wrap;
@@ -660,7 +648,9 @@ width: 40%;
 .cpp_group {
   padding-top: 10px;
 }
-/* ////////////////////////////////////////FOOTER/////////////////// */
+
+/* ========================================================================== REVIEWS & FOOTER
+   ========================================================================== */
 .review {
   display: flex;
   flex-wrap: wrap;
@@ -680,11 +670,13 @@ width: 40%;
 }
 footer {
   text-align: center;
-  background-color: #1b405e;
+  background-color: var(--footer-navy);
   padding: 10px;
   color: white;
 }
-/* MEDIA QUERIES */
+
+/* ========================================================================== MEDIA QUERIES
+   ========================================================================== */
 @media (max-width: 1260px) {
   .seca-wrapper {
     flex-direction: column;
@@ -713,8 +705,7 @@ footer {
   .index,
   .home-coachoffer,
   .graywrapper,
-  .yogalates-wrapper,
-  .company-group .groupcard-wrapper {
+  .yogalates-wrapper {
     flex-direction: column;
   }
   .index img {
@@ -758,10 +749,6 @@ footer {
     height: 150px;
   }
 
-  .media-pttext {
-    display: block;
-    padding-top: 200px;
-  }
   .yogaholiday-card1 {
     flex-direction: column;
     text-align: center;
@@ -789,10 +776,6 @@ footer {
     width: unset;
     padding-right: unset;
   }
-  .bbimg {
-    order: 2;
-    width: 100%;
-  }
   .review {
     display: block;
     padding: 20px;
@@ -802,21 +785,23 @@ footer {
     width: 50%;
   }
   .mango {
-  position: absolute;
+    position: absolute;
     z-index: 1;
-     padding-left: 190px;
+    padding-left: 190px;
     padding-top: 55px;
   }
 }
 
-/* Skip link (accessibility): visually hidden until it receives focus. */
+/* ========================================================================== ACCESSIBILITY
+   Skip link: visually hidden until it receives focus.
+   ========================================================================== */
 .skip-link {
   position: absolute;
   left: -9999px;
   top: 0;
   z-index: 999;
   padding: 0.5rem 1rem;
-  background: #25384f;
+  background: var(--skip-navy);
   color: #ffffff;
 }
 
