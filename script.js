@@ -44,6 +44,7 @@ document.addEventListener('click', (event) => {
   if (arrow) {
     const panel = document.getElementById('shrinkthisdiv');
     if (panel) panel.classList.toggle('expand-div');
+    arrow.setAttribute('aria-expanded', String(panel && panel.classList.contains('expand-div')));
     const arrowId = document.getElementById('arrow-id');
     if (arrowId) arrowId.classList.toggle('arrow-class');
   }

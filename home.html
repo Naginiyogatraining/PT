@@ -18,10 +18,15 @@
     <meta name="twitter:title" content="Nagini – Personal Training and Yoga in Reading" />
     <meta name="twitter:description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
     <meta name="twitter:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <!-- LCP background image (.gray coach wrapper): preload so it is discoverable
+         in the initial document instead of after style.css parse (timing only). -->
+    <link rel="preload" as="image" href="./pic/b&amp;w.jpg" fetchpriority="high" />
     <link rel="stylesheet" href="./style.css" />
 
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
     <script
@@ -34,6 +39,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
   </head>
