@@ -13,8 +13,8 @@
   'use strict';
   var script = document.currentScript;
   if (!script) return;
-  var wanted = (script.getAttribute('data-partials') || 'header footer').split(/\s+/);
-  var base = script.src.replace(/[^/]*$/, '');
+  var wanted = (window.__NAGINI_PARTIALS__ || script.getAttribute('data-partials') || 'header footer').split(/\s+/);
+  var base = document.baseURI.replace(/[^/]*$/, '');
   var slots = { header: 'afterbegin', footer: 'beforeend' };
 
   function load(name) {
