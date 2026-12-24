@@ -11,7 +11,9 @@
 // blocked and the page renders without chrome (degraded, logged).
 (function () {
   'use strict';
-  var script = document.currentScript;
+  // currentScript is null during module-script evaluation (dist build tags
+  // this as type="module"); fall back to locating the tag by src.
+  var script = document.currentScript || document.querySelector('script[src*="includes"]');
   if (!script) return;
   var wanted = (window.__NAGINI_PARTIALS__ || script.getAttribute('data-partials') || 'header footer').split(/\s+/);
   var base = document.baseURI.replace(/[^/]*$/, '');
