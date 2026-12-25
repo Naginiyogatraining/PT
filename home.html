@@ -4,10 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home</title>
+    <meta name="description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <link rel="canonical" href="https://naginiyogatraining.github.io/PT/home.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nagini Yoga &amp; Personal Training" />
+    <meta property="og:title" content="Nagini – Personal Training and Yoga in Reading" />
+    <meta property="og:description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <meta property="og:url" content="https://naginiyogatraining.github.io/PT/home.html" />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nagini – Personal Training and Yoga in Reading" />
+    <meta name="twitter:description" content="Meet Eudoxia Hannl, personal trainer based in Reading. Personal training, yoga, group classes and workshops to help you build your body." />
+    <meta name="twitter:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <!-- LCP background image (.gray coach wrapper): preload so it is discoverable
+         in the initial document instead of after style.css parse (timing only). -->
+    <link rel="preload" as="image" href="./pic/b&amp;w.jpg" fetchpriority="high" />
     <link rel="stylesheet" href="./style.css" />
 
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
     <script
@@ -19,53 +38,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Oswald:wght@200..700&amp;display=swap"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
   </head>
 
   <body class="inter-textfamily">
-    <!-- <header class="header">
-      <div class="header__content">
-    
-    <nav class="nav">
-        <ul class="links">
-          <li><a href="./personaltraining.html">Personal Training</a></li>
-          <li><a href="./yoga.html">Yoga/Pilates</a></li>
-          <li><a href="./recipes.html">Recipes</a></li>
-        </ul>
-      </nav>
-    </div>
-    
-</header> -->
     <header>
-      <div class="mobile-menu-button">
-        <div class="lines-button" onclick="buttonToggle(this)">
-          <span class="lines"><span></span> </span>
-        </div>
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipes.html">recipes</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
       <div class="gray header"></div>
     </header>
+    <main id="main">
     <div class="gray coach__wrapper">
       <div class="transparenttextdecoration">
         <h1>Meet your coach</h1>
@@ -113,13 +97,8 @@
           </p>
           <div class="button">
             <a
-              href=""
-              onclick="
-                Calendly.initPopupWidget({
-                  url: 'https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session',
-                });
-                return false;
-              "
+              href="https://calendly.com/eudoxia87/introductory-offer-4x-1h-pt-session"
+              data-calendly="popup"
               >introductory offer</a
             >
           </div>
@@ -128,8 +107,8 @@
         <img
           class="goldframeforimg"
           src="./pic/coach.1000x1000px.jpg"
-          alt="image from instructor"
-        />
+          alt="Eudoxia Hannl, personal trainer based in Reading"
+         loading="lazy" decoding="async"/>
       </div>
     </div>
 
@@ -150,31 +129,31 @@
       <div class="classicon-wrapper">
         <div>
           <a href="./personaltraining.html">
-            <img src="./pic/b&w3.3.jpg" alt="Personal Training" />
+            <img src="./pic/b&amp;w3.3.jpg" alt="Personal Training"  loading="lazy" decoding="async"/>
             <h2>Personal Training</h2>
           </a>
         </div>
         <div>
           <a href="./yoga.html">
-            <img src="./pic/b&w4.4.jpg" alt="yoga and pilates" />
+            <img src="./pic/b&amp;w4.4.jpg" alt="yoga and pilates"  loading="lazy" decoding="async"/>
             <h2>Yoga/Pilates</h2>
           </a>
         </div>
         <div>
           <a href="./group.html">
-            <img src="./pic/b&w2.2.jpg" alt="Group Classes" />
+            <img src="./pic/b&amp;w2.2.jpg" alt="Group Classes"  loading="lazy" decoding="async"/>
             <h2>Workout Plans</h2>
           </a>
         </div>
         <div>
           <a href="./workshop.html">
-            <img src="./pic/b&w1.1.jpg" alt="Workshop" />
+            <img src="./pic/b&amp;w1.1.jpg" alt="Workshop"  loading="lazy" decoding="async"/>
             <h2>Workshop</h2>
           </a>
         </div>
         <div>
           <a href="./secabodycompositionanalysis.html">
-            <img src="./pic/b&w-seca.jpg" alt="seca" />
+            <img src="./pic/b&amp;w-seca.jpg" alt="seca body composition analyzer"  loading="lazy" decoding="async"/>
             <h2>Body Composition</h2>
           </a>
         </div>
@@ -197,20 +176,11 @@
       <div class="btn-group">
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/free-pt-consultation',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87/free-pt-consultation"
+            data-calendly="popup"
             >The Atrium Health Club
           </a>
         </div>
-        <!-- <div class="button">
-                <a href=""onclick="Calendly.initPopupWidget({url: 'https://calendly.com/eudoxia87/consultation',});return false;">Outdoor
-                </a>
-              </div> -->
       </div>
     </div>
     <!-- consultation container end     -->
@@ -220,10 +190,10 @@
       <div class="yb-wrapper">
         <div class="ybimg-wrapper">
           <div class="yp1">
-            <img class="yp" src="./pic/y2.jpg" alt="yoga pose" />
+            <img class="yp" src="./pic/y2.jpg" alt="Person practising yoga"  loading="lazy" decoding="async"/>
           </div>
           <div class="yp2">
-            <img class="yp" src="./pic/y1.jpg" alt="yoga pose" />
+            <img class="yp" src="./pic/y1.jpg" alt="Person practising yoga"  loading="lazy" decoding="async"/>
           </div>
         </div>
 
@@ -301,7 +271,7 @@
               alt="ClassPass Partner"
               src="https://partners-new.classpass.com/hubfs/ClassPass/badges/ClassPass-CPpartner-black.png"
               width="200px"
-            />
+             loading="lazy" decoding="async"/>
           </a>
         </div>
       </div>
@@ -311,22 +281,22 @@
         <p>Have questions, or want more informations</p>
         <p>
           Eudoxia Hannl<br />
-          Nagini Yoga & Personal Training<br />
+          Nagini Yoga &amp; Personal Training<br />
           Reading, Berkshire, England<br />
         </p>
 
         <div class="smallicons">
           <div>
             <a href="https://www.facebook.com/profile.php?id=61573713380263">
-              <img class="tiny" src="./pic/fb.jpg" />
+              <img class="tiny" src="./pic/fb.jpg" alt="Facebook"  loading="lazy" decoding="async"/>
             </a>
           </div>
           <div>
             <a
-              target="_blank"
+              target="_blank" rel="noopener"
               href="https://www.instagram.com/naginiyogatraining"
             >
-              <img class="tiny" src="./pic/insta-1.jpg" alt="instagram" />
+              <img class="tiny" src="./pic/insta-1.jpg" alt="instagram"  loading="lazy" decoding="async"/>
             </a>
           </div>
           <div>
@@ -334,8 +304,8 @@
               <img
                 class="tiny"
                 src="./pic/whatsapp.jpg"
-                alt="tel:+447490691251"
-              />
+                alt="WhatsApp"
+               loading="lazy" decoding="async"/>
             </a>
           </div>
           <div>
@@ -344,7 +314,7 @@
                 class="tiny"
                 src="./pic/mail.jpg"
                 alt="naginiyogatraining@gmail.com"
-            /></a>
+             loading="lazy" decoding="async"/></a>
           </div>
         </div>
       </div>
@@ -436,12 +406,9 @@
       </div>
     </div>
 
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+    </main>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+    <script src="./script.js"></script>
+  
+    <script src="./includes.js" data-partials="header footer"></script></body>
 </html>

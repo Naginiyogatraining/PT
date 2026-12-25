@@ -1,0 +1,18 @@
+{
+  "name": "nagini-pt",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "description": "Nagini Yoga & Personal Training website — Vite multi-page app",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 8124 --strictPort",
+    "test": "playwright test",
+    "test:dist": "node test/dist-gate.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "vite": "^7.3.8"
+  }
+}

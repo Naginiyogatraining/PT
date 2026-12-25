@@ -4,9 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>seca-body-composition-analysis</title>
+    <meta name="description" content="seca body composition analysis in Reading. Know your full body composition, including muscle, fat and water, and track your progress." />
+    <link rel="canonical" href="https://naginiyogatraining.github.io/PT/secabodycompositionanalysis.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nagini Yoga &amp; Personal Training" />
+    <meta property="og:title" content="seca Body Composition Analysis – Nagini" />
+    <meta property="og:description" content="seca body composition analysis in Reading. Know your full body composition, including muscle, fat and water, and track your progress." />
+    <meta property="og:url" content="https://naginiyogatraining.github.io/PT/secabodycompositionanalysis.html" />
+    <meta property="og:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="seca Body Composition Analysis – Nagini" />
+    <meta name="twitter:description" content="seca body composition analysis in Reading. Know your full body composition, including muscle, fat and water, and track your progress." />
+    <meta name="twitter:image" content="https://naginiyogatraining.github.io/PT/pic/coach.1000x1000px.jpg" />
     <link rel="stylesheet" href="./style.css" />
     <link
       href="https://assets.calendly.com/assets/external/widget.css"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
     <script
@@ -18,41 +34,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Oswald:wght@200..700&amp;display=swap"
+      media="print"
+      onload="this.media='all'"
       rel="stylesheet"
     />
   </head>
 
   <body class="inter-textfamily">
-    <div class="mobile-menu-button">
-      <div class="lines-button" onclick="buttonToggle(this)">
-        <span class="lines"><span></span> </span>
-
-        <div>
-          <div id="menu">
-            <div class="menu-list">
-              <ul>
-                <li class="menu-item">
-                  <a href="./home.html">Home</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./training.html">Training Types</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./recipes.html">Recipes</a>
-                </li>
-                <li class="menu-item">
-                  <a href="./retreat.html">Yoga Retreart</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <main id="main">
 
     <div class="xl-text">
-      <h2>KNOW YOUR FULL BODY COMPOSITION</h2>
+      <h1 class="page-title">KNOW YOUR FULL BODY COMPOSITION</h1>
     </div>
 
     <div class="seca-wrapper">
@@ -160,18 +153,13 @@
 
         <div class="button">
           <a
-            href=""
-            onclick="
-              Calendly.initPopupWidget({
-                url: 'https://calendly.com/eudoxia87/seca-tru-ultra-body-composition',
-              });
-              return false;
-            "
+            href="https://calendly.com/eudoxia87/seca-tru-ultra-body-composition"
+            data-calendly="popup"
             >Book Your SECA Body Composition Scan
           </a>
         </div>
       </div>
-      <img src="./pic/secaposter.jpg" alt="seca" />
+      <img src="./pic/secaposter.jpg" alt="seca body composition analyzer"  loading="lazy" decoding="async"/>
     </div>
 
     <!-- seca Body Composition Analysis     -->
@@ -219,12 +207,9 @@
       </div>
     </div> -->
 
-    <footer>@2024 by Nagini Yoga & Personal Training, Reading, UK</footer>
+    </main>
 
-    <script>
-      function buttonToggle(x) {
-        x.classList.toggle("toggle");
-      }
-    </script>
-  </body>
+    <script src="./script.js"></script>
+  
+    <script src="./includes.js" data-partials="header footer"></script></body>
 </html>
