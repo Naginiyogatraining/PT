@@ -233,15 +233,13 @@ li {
   position: absolute;
   z-index: 1;
 }
-.xl-text h2 {
+.xl-text h1 {
   font-size: 3.5rem;
 } */
 .page100vh {
   height: 100vh; /*energyballs.htm strech to full screen */
 }
-.containerwidth {
-      width: 200%;
-}
+
 .xtrapadding {
       padding: 0px 150px 0px 150px;
 }
@@ -422,15 +420,15 @@ li {
 .blue-transparent {
   background-color: #7faecbda;
 }
+.backband-wrapper,
 .seca-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
 }
-.secatextandimg {
-  width: 80%;
-}
+
+.backband-wrapper img,
 .seca-wrapper img {
   max-width: 700px; /* makes the image scale down if it has to, but never scale up to be larger than its real size. use: px, fit-content, % */
 }
@@ -576,10 +574,6 @@ width: 40%;
   flex: 1 1;
   padding: 10px;
 }
-/* ///////////////////////////////////////////////workshop */
-.backband-wrapper {
-  padding: 0px 20px 0px 20px;
-}
 
 /* //////////////////////////////////////////////YogaHoliday */
 .yogaholiday-wrapper {
@@ -680,17 +674,22 @@ width: 40%;
   gap: 5px;
 }
 footer {
+  font-size: 15px;
   text-align: center;
   background-color: #1b405e;
-  padding: 10px;
+  padding: 5px;
   color: white;
 }
 /* MEDIA QUERIES */
 @media (max-width: 1260px) {
+  
+  .backband-wrapper,
   .seca-wrapper {
-    flex-direction: column;
-    padding-left: 0px;
+    display: block;
+    
+    
   }
+  
   .seca-wrapper img {
     max-width: 400px;
   }
@@ -754,8 +753,7 @@ footer {
     display: block;
   }
   .recipe img {
-    /* display: block;
-    width: 50%; */
+   
     height: 150px;
   }
 
