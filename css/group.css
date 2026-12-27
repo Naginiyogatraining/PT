@@ -3,7 +3,10 @@
    Every rule here is used by these pages only (runtime audit
    scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
    Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
-   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs.
+   Manual addition (css-shrink): .arrow-class moved here from style.css —
+   group.html is its only user (script.js toggles it on #arrow-id). Re-apply
+   after any re-split. */
 
 @media (min-width: 1000.02px) {
 h2 {
@@ -126,6 +129,14 @@ width: 40%;
     width: 100%;
   }
 
+}
+
+/* Moved from style.css: only group.html uses this (JS-toggled on #arrow-id) */
+.arrow-class {
+  transform: rotate(180deg);
+  width: 50px;
+  height: 50px;
+  float: right;
 }
 
 
