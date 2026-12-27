@@ -1,0 +1,102 @@
+/* personaltraining.css — page-local CSS.
+   Loaded by: personaltraining.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+@media (min-width: 1000.02px) {
+h2 {
+  font-size: 2.5rem;
+}
+}
+
+
+.header {
+  height: 100px;
+  row-gap: 18px;
+}
+
+.float-r {
+  float: right;
+}
+
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.blackaddvert {
+  display: flex;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+
+.blackaddvert img {
+  display: none;
+}
+
+.texaligncenter {
+  text-align: center;
+}
+
+.transparenttextdecoration-margin {
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 10px;
+  margin: 10px;
+  align-content: center;
+}
+
+.oblique-text {
+  font-style: oblique;
+  font-weight: 500;
+}
+
+.gray {
+  background-image: url("../pic/b&w.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.graywrapper img {
+  width: 30%; /* makes the image as wide as its container, and will scale up and down */
+  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
+}
+
+.company-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.company {
+  border: 1px solid black;
+  flex: 1 1;
+  padding: 10px;
+}
+
+@media (max-width: 1000px) {
+.graywrapper img {
+    display: none;
+  }
+
+.blackaddvert img {
+    display: block;
+    width: 50%;
+  }
+
+}
+
+

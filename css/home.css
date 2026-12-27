@@ -1,0 +1,263 @@
+/* home.css — page-local CSS.
+   Loaded by: home.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+@media (min-width: 1000.02px) {
+h2 {
+  font-size: 2.5rem;
+}
+}
+
+
+.header {
+  height: 100px;
+  row-gap: 18px;
+}
+
+.smallicons {
+  display: flex;
+  gap: 5px;
+  padding: 20px 0;
+}
+
+.tiny {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.review-button {
+  border-width: 2px;
+  border-radius: 4px;
+  line-height: 18px;
+  padding: 8px 20px;
+  font-style: normal;
+  font-weight: 700;
+  text-transform: none;
+  background-color: yellow;
+  transform: scale(1.1);
+  text-align: center;
+  justify-self: center;
+  justify-content: center; /* Horizontally centers */
+  align-items: center; /* Vertically centers */
+}
+
+.texaligncenter {
+  text-align: center;
+}
+
+.topic-text {
+  padding: 20px;
+  text-align: center;
+}
+
+.transparenttextdecoration {
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 0px 50px 0px 50px;
+  text-align: justify;
+}
+
+.transparentbordertextdecoration {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  align-content: center;
+}
+
+.highliht {
+  color: white;
+  background-color: var(--navy);
+  font-size: 1.5rem;
+  border-radius: 30px;
+  padding: 5px 20px;
+}
+
+.oblique-text {
+  font-style: oblique;
+  font-weight: 500;
+}
+
+.services_wrapper {
+  background-color: black;
+  color: white;
+  padding: 0px 20px;
+  text-align: center;
+}
+
+.gray {
+  background-image: url("../pic/b&w.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.gold {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+.goldframeforimg {
+  border: 5px solid var(--gold-frame);
+  border-radius: 20px;
+  /* width: 100%; */
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.index,
+.home-coachoffer {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+
+.coach__wrapper img {
+  margin: 10px;
+  height: 300px;
+  width: 300px;
+}
+
+.bluemandala {
+  background-image: url("../pic/blueM.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 50px;
+}
+
+.yb-wrapper {
+  display: flex;
+  gap: 50px;
+}
+
+.ybimg-wrapper {
+  align-items: center;
+}
+
+.yp1 {
+  padding-left: 25%;
+}
+
+.yp2 {
+  /* width: 100%; */
+  margin-top: -20%;
+  padding-right: 25%;
+  margin-right: 25%;
+}
+
+.yp {
+  width: 100%;
+  border-radius: 30px;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.classicon-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.classicon-wrapper a {
+  text-decoration: none;
+  color: white;
+}
+
+.classicon-wrapper a:active {
+  color: grey;
+}
+
+.classicon-wrapper img {
+  height: 300px;
+  border-radius: 30px;
+  margin: 20px;
+}
+
+.classicon-wrapper img:hover {
+  transform: scale(1.1);
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  background-image: url("../pic/blue01.jpg");
+  color: white;
+}
+
+.item a {
+  color: white;
+  text-decoration: none;
+}
+
+.item {
+  flex: 1 0 40%;
+}
+
+.cpp,
+.cpp_yoga {
+  display: flex;
+  float: right;
+  padding: 25px;
+}
+
+.review {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+  background-color: black;
+  padding: 0px 25px 0px 25px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.review-element {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (max-width: 1000px) {
+.bluemandala,
+  .services_wrapper {
+    padding: 0;
+  }
+
+.yb-wrapper {
+    flex-direction: column;
+    gap: 0px;
+  }
+
+.ybimg-wrapper {
+    padding: 50px;
+  }
+
+.transparenttextdecoration {
+    padding: 20px;
+  }
+
+.transparentbordertextdecoration {
+    border-radius: 0px;
+  }
+
+.review {
+    display: block;
+    padding: 20px;
+  }
+
+}
+
+

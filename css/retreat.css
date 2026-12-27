@@ -1,0 +1,61 @@
+/* retreat.css — page-local CSS.
+   Loaded by: retreat.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
+
+.yogaholiday-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+}
+
+.yogaholiday-wrapper img {
+  width: 800px;
+}
+
+.yogaholidaytext1 {
+  padding: 50px;
+  margin-top: 100px;
+}
+
+.yogaholidaytext2 {
+  background-color: var(--gray);
+  z-index: 1;
+  padding: 50px 20px;
+  margin: 100px -280px 100px 0px;
+}
+
+@media (max-width: 1000px) {
+.yogaholiday-card1 {
+    flex-direction: column;
+    text-align: center;
+    color: white;
+  }
+
+.yogaholidaytext1 {
+    padding: 0px;
+    margin-top: 0px;
+  }
+
+.yogaholiday-card2 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+.yogaholidaytext2 {
+    color: white;
+    background-color: #0651a100;
+    padding: 0px;
+    margin: 20px 20px;
+  }
+
+}
+
+

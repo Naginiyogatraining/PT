@@ -1,0 +1,41 @@
+/* training.css — page-local CSS.
+   Loaded by: training.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
+
+.card-text {
+  padding: 20px;
+  text-align: left;
+}
+
+.blue {
+  background-color: var(--blue);
+}
+
+.training-card {
+  display: flex;
+  width: 33%;
+  flex-direction: column;
+}
+
+.training-card img {
+  width: 100%;
+}
+
+@media (max-width: 1000px) {
+.index img,
+  .golditem-card,
+  .training-card {
+    width: 100%;
+  }
+
+}
+
+

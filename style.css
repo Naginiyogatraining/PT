@@ -77,9 +77,7 @@ h1 {
   font-style: normal;
 }
 
-h2 {
-  font-size: 2.5rem;
-}
+
 /* Page titles promoted h2 -> h1 keep their previous inherited look */
 h1.page-title {
   font-family: inherit;
@@ -106,51 +104,15 @@ li {
 
 /* ========================================================================== LAYOUT & UTILITIES
    ========================================================================== */
-.header {
-  height: 100px;
-  row-gap: 18px;
-}
-.float-r {
-  float: right;
-}
-.flex {
-  display: flex;
-  /* justify-self: center; */
-}
-.smallicons {
-  display: flex;
-  gap: 5px;
-  padding: 20px 0;
-}
-.tiny {
-  width: 40px;
-  height: 40px;
-  margin: 5px;
-}
-.textandbtn {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px;
-}
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-.blackaddvert {
-  display: flex;
-  padding: 10px;
-  background-color: #000000;
-  color: white;
-  text-align: center;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.blackaddvert img {
-  display: none;
-}
+
+
+
+
+
+
+
+
+
 .button {
   background-color: var(--navy);
   border: 2px solid white;
@@ -171,412 +133,119 @@ li {
 .button a:hover {
   background-color: #000000;
 }
-.review-button {
-  border-width: 2px;
-  border-radius: 4px;
-  line-height: 18px;
-  padding: 8px 20px;
-  font-style: normal;
-  font-weight: 700;
-  text-transform: none;
-  background-color: yellow;
-  transform: scale(1.1);
-  text-align: center;
-  justify-self: center;
-  justify-content: center; /* Horizontally centers */
-  align-items: center; /* Vertically centers */
-}
-.arrow-height {
-  height: 50px;
-  width: 100%;
-}
+
+
 .arrow-class {
   transform: rotate(180deg);
   width: 50px;
   height: 50px;
   float: right;
 }
-.arrowStyle {
-  background: none;
-  transform: rotate(180deg);
-  border: 0;
-  width: 50px;
-  height: 50px;
-  float: right;
-}
+
 
 /* ========================================================================== TEXT & DECORATION
    ========================================================================== */
-.texaligncenter {
-  text-align: center;
-}
+
 .textstyle {
   padding: 20px;
   text-align: justify;
 }
-.card-text {
-  padding: 20px;
-  text-align: left;
-}
-.topic-text {
-  padding: 20px;
-  text-align: center;
-}
-.transparenttextdecoration-margin {
-  background-color: rgba(255, 255, 255, 0.5);
-  padding: 10px;
-  margin: 10px;
-  align-content: center;
-}
-.transparenttextdecoration {
-  background-color: rgba(255, 255, 255, 0.5);
-  padding: 0px 50px 0px 50px;
-  text-align: justify;
-}
-.transparentbordertextdecoration {
-  background-color: rgba(255, 255, 255, 0.8);
-  border-radius: 20px;
-  padding: 20px;
-  text-align: center;
-  align-content: center;
-}
-.highliht {
-  color: white;
-  background-color: var(--navy);
-  font-size: 1.5rem;
-  border-radius: 30px;
-  padding: 5px 20px;
-}
-.oblique-text {
-  font-style: oblique;
-  font-weight: 500;
-}
 
-/* ========================================================================== HERO / SPLASH TEXT (index)
-   ========================================================================== */
-.xl-text {
-  color: var(--ink-navy);
-  text-shadow: 3px 3px 4px rgb(5, 5, 5);
-  padding-left: 20px;
-}
-.xl-text > div {
-  position: absolute;
-  z-index: 1;
-}
-.xl-text h1,
-.xl-text h2 {
-  font-size: 3.5rem;
-}
 
-/* ========================================================================== COLOUR & BACKGROUND HELPERS
-   ========================================================================== */
-.services_wrapper {
-  background-color: black;
-  color: white;
-  padding: 0px 20px;
-  text-align: center;
-}
-.gray {
-  background-image: url("./pic/b&w.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-}
-.blue-bg {
-  background-image:  linear-gradient(rgba(8, 28, 41, 0.4), rgba(8, 28, 41, 0.4)),
-    url("./pic/blue02.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  color: white;
-}
-.bluebgmotivationtext {
-  background-image: url("./pic/blue000.jpg");
-  color: white;
-  background-size: cover;
-  padding: 20px;
-  text-align: center;
-  text-shadow: 2px 2px black;
-}
-.blue {
-  background-color: var(--blue);
-}
-.gold {
-  background-color: var(--gold);
-  color: var(--navy);
-}
-.blue-transparent {
-  background-color: #7faecbda;
-}
-.goldframeforimg {
-  border: 5px solid var(--gold-frame);
-  border-radius: 20px;
-  /* width: 100%; */
-  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
-}
 
-/* ========================================================================== INDEX & HOME
-   ========================================================================== */
-.indexbasedecoration {
-  padding: 40px;
-}
-.index,
-.home-coachoffer {
-  display: flex;
-  gap: 20px;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.index img {
-  margin: 20px;
-  width: 50%; /* makes the image as wide as its container, and will scale up and down */
-  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
-}
 
-/* ========================================================================== CARDS & RECIPES
-   ========================================================================== */
-.foodimgsize img,
-.recipe img {
-  height: 300px;
-  width: auto;
-}
-.golditem-card-wrapper,
-.recipe {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  padding: 20px;
-  gap: 20px;
-}
-.golditem-card {
-  display: flex;
-  flex-direction: column;
-  background-color: var(--gold);
-   /*width: fit-content;    if img size changed the frame width changes too */
-width: 40%;
-  border: 5px solid transparent;
-  border-radius: 20px;
-  overflow: hidden;
-  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
-}
-.golditemtext {
-  padding: 10px;
-  text-align: justify;
-}
-.golditem-card img {
-  width: 100%;
-  /* height: 100%; */
-  /* A kettlebell workout img merete nem egyezik a tobbivel - ezert nincs height */
-  object-fit: cover;
-}
 
-/* ========================================================================== MEET YOUR COACH
-   ========================================================================== */
-.coach__wrapper img {
-  margin: 10px;
-  height: 300px;
-  width: 300px;
-}
 
-/* ========================================================================== YOGA BIO
-   ========================================================================== */
-.bluemandala {
-  background-image: url("./pic/blueM.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  padding: 50px;
-}
-.yb-wrapper {
-  display: flex;
-  gap: 50px;
-}
-.ybimg-wrapper {
-  align-items: center;
-}
-.yp1 {
-  padding-left: 25%;
-}
-.yp2 {
-  /* width: 100%; */
-  margin-top: -20%;
-  padding-right: 25%;
-  margin-right: 25%;
-}
-.yp {
-  width: 100%;
-  border-radius: 30px;
-  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
-}
 
-/* ========================================================================== CLASSES (class-icons grid)
-   ========================================================================== */
-.classicon-wrapper {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  text-align: center;
-  padding-bottom: 20px;
-}
-.classicon-wrapper a {
-  text-decoration: none;
-  color: white;
-}
-.classicon-wrapper a:active {
-  color: grey;
-}
-.classicon-wrapper img {
-  height: 300px;
-  border-radius: 30px;
-  margin: 20px;
-}
-.classicon-wrapper img:hover {
-  transform: scale(1.1);
-}
 
-/* ========================================================================== PERSONAL TRAINING
-   ========================================================================== */
-.graywrapper img {
-  width: 30%; /* makes the image as wide as its container, and will scale up and down */
-  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
-}
-.company-group {
-  display: flex;
-  gap: 10px;
-  margin-top: 10px;
-  text-align: center;
-}
-.company {
-  border: 1px solid black;
-  flex: 1 1;
-  padding: 10px;
-}
 
-/* ========================================================================== WORKSHOP
-   ========================================================================== */
-.backband-wrapper {
-  padding: 0px 20px 0px 20px;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ========================================================================== YOGA HOLIDAYS / RETREAT
    ========================================================================== */
-.yogaholiday-wrapper {
-  display: flex;
-  flex-direction: column;
-  padding: 50px;
-}
-.yogaholiday-wrapper img {
-  width: 800px;
-}
-.yogaholidaytext1 {
-  padding: 50px;
-  margin-top: 100px;
-}
-.yogaholidaytext2 {
-  background-color: var(--gray);
-  z-index: 1;
-  padding: 50px 20px;
-  margin: 100px -280px 100px 0px;
-}
+
+
+
+
 /* Relative positioning: This is very similar to static positioning, except that once the positioned element has taken its place in the normal flow, you can then modify its final position, including making it overlap other elements on the page. */
 /* modify the element's position? You need to use the top, bottom, left, and right properties */
-.training-card {
-  display: flex;
-  width: 33%;
-  flex-direction: column;
-}
-.training-card img {
-  width: 100%;
-}
 
-/* ========================================================================== YOGA CLASS (yoga.html)
-   NOTE: .yogalates-wrapper must stay after .bluemandala — yoga.html uses
-   both classes on one element and the later rule's padding wins.
-   ========================================================================== */
-.yogalates-wrapper {
-  display: flex;
-  padding: 20px;
-  gap: 20px;
-  text-align: center;
-}
-.yoga-page-intro,
-.lgcfoodprep {
-  width: 50%;
-  padding-right: 20px;
-}
 
-.yogalates {
-  flex: 1 1;
-}
 
-/* ========================================================================== ANALYSIS SECTIONS + SHARED LIST STYLING
-   ========================================================================== */
-.seca-wrapper {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-}
-.seca-wrapper img {
-  max-width: 700px; /* makes the image scale down if it has to, but never scale up to be larger than its real size. use: px, fit-content, % */
-}
 
-.seca-wrapper li,
-.discription li,
-.yoga-page-intro li,
-.backband-wrapper li {
- color:var(--ink-navy);
-  list-style: square;
-  margin-left: 20px;
-  }
 
-/* ========================================================================== LEGAL & CONTACT
-   ========================================================================== */
-.legal {
-  display: flex;
-  flex-wrap: wrap;
-  padding: 40px;
-  background-image: url("./pic/blue01.jpg");
-  color: white;
-}
-.item a {
-  color: white;
-  text-decoration: none;
-}
-.item {
-  flex: 1 0 40%;
-}
-.cpp,
-.cpp_yoga {
-  display: flex;
-  float: right;
-  padding: 25px;
-}
-.cpp_yoga {
-  padding-top: 50px;
-}
-.cpp_group {
-  padding-top: 10px;
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ========================================================================== REVIEWS & FOOTER
    ========================================================================== */
-.review {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  text-align: center;
-  align-items: center;
-  background-color: black;
-  padding: 0px 25px 0px 25px;
-  margin-bottom: 20px;
-  border-radius: 20px;
-  font-weight: bold;
-}
-.review-element {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
+
+
 footer {
   text-align: center;
   background-color: var(--footer-navy);
@@ -586,24 +255,14 @@ footer {
 
 /* ========================================================================== MEDIA QUERIES
    ========================================================================== */
-@media (max-width: 1260px) {
-  .seca-wrapper {
-    flex-direction: column;
-    padding-left: 0px;
-  }
-  .seca-wrapper img {
-    max-width: 400px;
-  }
-}
+
 @media (max-width: 1000px) {
   h1,
   h2,
   h1.page-title {
     font-size: 2rem;
   }
-  .xl-text h1.page-title {
-    font-size: 3.5rem;
-  }
+  
   h3,
   h4 {
     font-size: 1.5rem;
@@ -615,84 +274,26 @@ footer {
   .yogalates-wrapper {
     flex-direction: column;
   }
-  .index img,
-  .golditem-card,
-  .training-card {
-    width: 100%;
-  }
-  .strech100vh {
-    height: 100vh; /*index htm strech to full screen */
-  }
-  .cpp_yoga {
-    padding-top: 20px;
-  }
-  .cpp_yoga img {
-    width: 120px;
-  }
-  .bluemandala,
-  .services_wrapper {
-    padding: 0;
-  }
-  .yb-wrapper {
-    flex-direction: column;
-    gap: 0px;
-  }
-  .ybimg-wrapper {
-    padding: 50px;
-  }
-  .transparenttextdecoration {
-    padding: 20px;
-  }
-  .transparentbordertextdecoration {
-    border-radius: 0px;
-  }
-  .graywrapper img {
-    display: none;
-  }
-  .recipe img {
-    /* display: block;
-    width: 50%; */
-    height: 150px;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
-  .yogaholiday-card1 {
-    flex-direction: column;
-    text-align: center;
-    color: white;
-  }
-  .yogaholidaytext1 {
-    padding: 0px;
-    margin-top: 0px;
-  }
-  .yogaholiday-card2 {
-    flex-direction: column;
-    text-align: center;
-  }
-  .yogaholidaytext2 {
-    color: white;
-    background-color: #0651a100;
-    padding: 0px;
-    margin: 20px 20px;
-  }
-  .yoga-page-intro,
-  .lgcfoodprep {
-    width: unset;
-    padding-right: unset;
-  }
-  .review {
-    display: block;
-    padding: 20px;
-  }
-  .blackaddvert img {
-    display: block;
-    width: 50%;
-  }
-  .mango {
-    position: absolute;
-    z-index: 1;
-    padding-left: 190px;
-    padding-top: 55px;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
 }
 
 /* ========================================================================== ACCESSIBILITY

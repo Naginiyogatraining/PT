@@ -1,0 +1,69 @@
+/* recipes.css — page-local CSS.
+   Loaded by: recipes.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+.texaligncenter {
+  text-align: center;
+}
+
+.topic-text {
+  padding: 20px;
+  text-align: center;
+}
+
+.blue-bg {
+  background-image:  linear-gradient(rgba(8, 28, 41, 0.4), rgba(8, 28, 41, 0.4)),
+    url("../pic/blue02.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+
+.foodimgsize img,
+.recipe img {
+  height: 300px;
+  width: auto;
+}
+
+.golditem-card-wrapper,
+.recipe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 20px;
+}
+
+.golditem-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gold);
+   /*width: fit-content;    if img size changed the frame width changes too */
+width: 40%;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  overflow: hidden;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.golditem-card img {
+  width: 100%;
+  /* height: 100%; */
+  /* A kettlebell workout img merete nem egyezik a tobbivel - ezert nincs height */
+  object-fit: cover;
+}
+
+@media (max-width: 1000px) {
+.index img,
+  .golditem-card,
+  .training-card {
+    width: 100%;
+  }
+
+}
+
+

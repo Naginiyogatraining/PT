@@ -1,0 +1,67 @@
+/* index.css — page-local CSS.
+   Loaded by: index.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+@media (min-width: 1000.02px) {
+h2 {
+  font-size: 2.5rem;
+}
+}
+
+
+.oblique-text {
+  font-style: oblique;
+  font-weight: 500;
+}
+
+.blue-bg {
+  background-image:  linear-gradient(rgba(8, 28, 41, 0.4), rgba(8, 28, 41, 0.4)),
+    url("../pic/blue02.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+
+.goldframeforimg {
+  border: 5px solid var(--gold-frame);
+  border-radius: 20px;
+  /* width: 100%; */
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.indexbasedecoration {
+  padding: 40px;
+}
+
+.index,
+.home-coachoffer {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+
+.index img {
+  margin: 20px;
+  width: 50%; /* makes the image as wide as its container, and will scale up and down */
+  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
+}
+
+@media (max-width: 1000px) {
+.index img,
+  .golditem-card,
+  .training-card {
+    width: 100%;
+  }
+
+.strech100vh {
+    height: 100vh; /*index htm strech to full screen */
+  }
+
+}
+
+

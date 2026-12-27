@@ -1,0 +1,138 @@
+/* yoga.css — page-local CSS.
+   Loaded by: yoga.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+@media (min-width: 1000.02px) {
+h2 {
+  font-size: 2.5rem;
+}
+}
+
+
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.card-text {
+  padding: 20px;
+  text-align: left;
+}
+
+.xl-text {
+  color: var(--ink-navy);
+  text-shadow: 3px 3px 4px rgb(5, 5, 5);
+  padding-left: 20px;
+}
+
+.xl-text > div {
+  position: absolute;
+  z-index: 1;
+}
+
+.xl-text h1,
+.xl-text h2 {
+  font-size: 3.5rem;
+}
+
+.blue-transparent {
+  background-color: #7faecbda;
+}
+
+.bluemandala {
+  background-image: url("../pic/blueM.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 50px;
+}
+
+.yp1 {
+  padding-left: 25%;
+}
+
+.yp2 {
+  /* width: 100%; */
+  margin-top: -20%;
+  padding-right: 25%;
+  margin-right: 25%;
+}
+
+.yp {
+  width: 100%;
+  border-radius: 30px;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.yogalates-wrapper {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  text-align: center;
+}
+
+.yoga-page-intro,
+.lgcfoodprep {
+  width: 50%;
+  padding-right: 20px;
+}
+
+.yogalates {
+  flex: 1 1;
+}
+
+.seca-wrapper li,
+.discription li,
+.yoga-page-intro li,
+.backband-wrapper li {
+ color:var(--ink-navy);
+  list-style: square;
+  margin-left: 20px;
+  }
+
+.cpp,
+.cpp_yoga {
+  display: flex;
+  float: right;
+  padding: 25px;
+}
+
+.cpp_yoga {
+  padding-top: 50px;
+}
+
+@media (max-width: 1000px) {
+.xl-text h1.page-title {
+    font-size: 3.5rem;
+  }
+
+.cpp_yoga {
+    padding-top: 20px;
+  }
+
+.cpp_yoga img {
+    width: 120px;
+  }
+
+.bluemandala,
+  .services_wrapper {
+    padding: 0;
+  }
+
+.yoga-page-intro,
+  .lgcfoodprep {
+    width: unset;
+    padding-right: unset;
+  }
+
+}
+
+
