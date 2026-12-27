@@ -115,9 +115,7 @@
   color: white;
   padding: 40px;
 }
-.menu-list a:hover {
-  color:grey;
-}
+.menu-list a:hover,
 .menu-list a:active {
   color:grey;
 }
