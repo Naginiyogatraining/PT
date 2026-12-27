@@ -51,7 +51,7 @@ function run(cmd, args) {
   let server = null;
   if (!(await reachable())) {
     console.log('starting vite preview on :8124…');
-    server = spawn('npm.cmd', ['run', 'preview'], { cwd: PT_DIR, stdio: 'ignore' });
+    server = spawn('npm.cmd', ['run', 'preview'], { cwd: PT_DIR, stdio: 'ignore', shell: true });
     for (let i = 0; i < 60 && !(await reachable()); i++) {
       await new Promise((r) => setTimeout(r, 500));
     }
