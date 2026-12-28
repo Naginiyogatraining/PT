@@ -1,7 +1,6 @@
 
 
-@import "./shared/shared-01.css";
-@import "./shared/shared-16.css";
+@import "./shared/shared-02.css";
 .blue {
   background-color: var(--blue);
 }

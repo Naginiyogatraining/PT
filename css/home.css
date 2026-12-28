@@ -12,12 +12,7 @@
    them here (.button, .review-button, .transparentbordertextdecoration) —
    keep. Re-apply after any re-split. */
 
-@import "./shared/shared-02.css";
-@import "./shared/shared-07.css";
-@import "./shared/shared-10.css";
-@import "./shared/shared-12.css";
-@import "./shared/shared-13.css";
-@import "./shared/shared-14.css";
+@import "./shared/shared-01.css";
 @media (min-width: 1000.02px) {
 h2 {
   font-size: 40px;

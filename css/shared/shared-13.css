@@ -1,9 +1,0 @@
-/* Shared rules for: home, recipes
-   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
-   cluster; @imported at the top of each member cluster (delivery-neutral).
-   Do not regenerate with css-split.cjs without re-extracting. */
-
-.topic-text {
-  padding: 20px;
-  text-align: center;
-}

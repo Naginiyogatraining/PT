@@ -5,11 +5,8 @@
    Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
    re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
 
+@import "./shared/shared-01.css";
 @import "./shared/shared-02.css";
-@import "./shared/shared-04.css";
-@import "./shared/shared-05.css";
-@import "./shared/shared-08.css";
-@import "./shared/shared-12.css";
 .goldframeforimg {
   border: 5px solid var(--gold-frame);
   border-radius: 20px;

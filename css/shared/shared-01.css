@@ -1,9 +1,58 @@
-/* Shared rules for: group, personaltraining, retreat, training, workshop, yoga
-   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
-   cluster; @imported at the top of each member cluster (delivery-neutral).
+/* Shared rules, hand-merged 2026-12-28 from 16 member-set files for source
+   tidiness (2 files is the minimum the <=5822B/page delivery budget allows:
+   one file would put home at ~6901B). Originally extracted by
+   scripts/pt-verify/css-extract-shared.cjs: every rule below is byte-identical
+   across the clusters listed in its comment and @imported at the top of each.
    Do not regenerate with css-split.cjs without re-extracting. */
 
-.flex {
+/* Shared by: energyballs, group, home, index, personaltraining */
+.oblique-text {
+  font-style: oblique;
+  font-weight: 500;
+}
+
+/* Shared by: home, personaltraining, workshop, yoga */
+.btn-group {
   display: flex;
-  /* justify-self: center; */
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+/* Shared by: home, personaltraining, recipes */
+.texaligncenter {
+  text-align: center;
+}
+
+/* Shared by: home, index */
+.index,
+.home-coachoffer {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+
+/* Shared by: home, recipes */
+.topic-text {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Shared by: home, yoga */
+.yp1 {
+  padding-left: 25%;
+}
+
+.yp2 {
+  /* width: 100%; */
+  margin-top: -20%;
+  padding-right: 25%;
+  margin-right: 25%;
+}
+
+.cpp,
+.cpp_yoga {
+  display: flex;
+  float: right;
+  padding: 25px;
 }

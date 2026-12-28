@@ -10,10 +10,6 @@
 
 @import "./shared/shared-01.css";
 @import "./shared/shared-02.css";
-@import "./shared/shared-03.css";
-@import "./shared/shared-05.css";
-@import "./shared/shared-06.css";
-@import "./shared/shared-11.css";
 .textandbtn {
   display: flex;
   flex-wrap: wrap;

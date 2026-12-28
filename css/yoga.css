@@ -6,12 +6,7 @@
    re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
 
 @import "./shared/shared-01.css";
-@import "./shared/shared-05.css";
-@import "./shared/shared-06.css";
-@import "./shared/shared-07.css";
-@import "./shared/shared-14.css";
-@import "./shared/shared-15.css";
-@import "./shared/shared-16.css";
+@import "./shared/shared-02.css";
 .blue-transparent {
   background-color: #7faecbda;
 }

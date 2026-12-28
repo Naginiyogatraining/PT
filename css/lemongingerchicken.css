@@ -1,10 +1,6 @@
 
 
-@import "./shared/shared-03.css";
-@import "./shared/shared-04.css";
-@import "./shared/shared-08.css";
-@import "./shared/shared-09.css";
-@import "./shared/shared-15.css";
+@import "./shared/shared-02.css";
 @media (max-width: 1000px) {
 .recipe img {
     /* display: block;

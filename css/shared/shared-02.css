@@ -1,16 +1,110 @@
-/* Shared rules for: energyballs, group, home, index, personaltraining
-   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
-   cluster; @imported at the top of each member cluster (delivery-neutral).
+/* Shared rules, hand-merged 2026-12-28 from 16 member-set files for source
+   tidiness (2 files is the minimum the <=5822B/page delivery budget allows:
+   one file would put home at ~6901B). Originally extracted by
+   scripts/pt-verify/css-extract-shared.cjs: every rule below is byte-identical
+   across the clusters listed in its comment and @imported at the top of each.
    Do not regenerate with css-split.cjs without re-extracting. */
 
-/* energyballs.css — page-local CSS.
-   Loaded by: energyballs.html, PomegranateSalad.html.
-   Every rule here is used by these pages only (runtime audit
-   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
-   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
-   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+/* Shared by: group, personaltraining, retreat, training, workshop, yoga */
+.flex {
+  display: flex;
+  /* justify-self: center; */
+}
 
-.oblique-text {
-  font-style: oblique;
-  font-weight: 500;
+/* Shared by: energyballs, group, lemongingerchicken, recipes */
+.golditem-card-wrapper,
+.recipe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Shared by: energyballs, index, lemongingerchicken, recipes */
+.blue-bg {
+  background-image:  linear-gradient(rgba(8, 28, 41, 0.4), rgba(8, 28, 41, 0.4)),
+    url("../../pic/blue02.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+
+/* Shared by: group, index, personaltraining, yoga */
+@media (min-width: 1000.02px) {
+  h2 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Shared by: group, secabodycompositionanalysis, workshop, yoga */
+.xl-text {
+  color: var(--ink-navy);
+  text-shadow: 3px 3px 4px rgb(5, 5, 5);
+  padding-left: 20px;
+}
+
+.xl-text > div {
+  position: absolute;
+  z-index: 1;
+}
+
+.xl-text h1,
+.xl-text h2 {
+  font-size: 3.5rem;
+}
+
+.seca-wrapper li,
+.discription li,
+.yoga-page-intro li,
+.backband-wrapper li {
+ color:var(--ink-navy);
+  list-style: square;
+  margin-left: 20px;
+  }
+
+/* Shared by: energyballs, index, lemongingerchicken */
+.indexbasedecoration {
+  padding: 40px;
+}
+
+/* Shared by: energyballs, lemongingerchicken, recipes */
+.foodimgsize img,
+.recipe img {
+  height: 300px;
+  width: auto;
+}
+
+/* Shared by: group, recipes */
+.golditem-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gold);
+   /*width: fit-content;    if img size changed the frame width changes too */
+width: 40%;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  overflow: hidden;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.golditem-card img {
+  width: 100%;
+  /* height: 100%; */
+  /* A kettlebell workout img merete nem egyezik a tobbivel - ezert nincs height */
+  object-fit: cover;
+}
+
+/* Shared by: lemongingerchicken, yoga */
+.yoga-page-intro,
+.lgcfoodprep {
+  width: 50%;
+  padding-right: 20px;
+}
+
+/* Shared by: training, yoga */
+.card-text {
+  padding: 20px;
+  text-align: left;
 }
