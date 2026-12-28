@@ -1,0 +1,16 @@
+/* Shared rules for: energyballs, group, home, index, personaltraining
+   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
+   cluster; @imported at the top of each member cluster (delivery-neutral).
+   Do not regenerate with css-split.cjs without re-extracting. */
+
+/* energyballs.css — page-local CSS.
+   Loaded by: energyballs.html, PomegranateSalad.html.
+   Every rule here is used by these pages only (runtime audit
+   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
+   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
+   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
+
+.oblique-text {
+  font-style: oblique;
+  font-weight: 500;
+}

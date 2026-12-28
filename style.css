@@ -72,7 +72,6 @@ h1 {
   font-weight: bold;
 }
 
-
 /* Page titles promoted h2 -> h1 keep their previous inherited look */
 h1.page-title {
   font-family: inherit;
@@ -93,17 +92,8 @@ a {
   text-decoration: none;
 }
 
-
 /* ========================================================================== LAYOUT & UTILITIES
    ========================================================================== */
-
-
-
-
-
-
-
-
 
 .button {
   background-color: var(--navy);
@@ -126,10 +116,6 @@ a {
   background-color: #000000;
 }
 
-
-
-
-
 /* ========================================================================== TEXT & DECORATION
    ========================================================================== */
 
@@ -138,100 +124,14 @@ a {
   text-align: justify;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ========================================================================== YOGA HOLIDAYS / RETREAT
    ========================================================================== */
-
-
-
 
 /* Relative positioning: This is very similar to static positioning, except that once the positioned element has taken its place in the normal flow, you can then modify its final position, including making it overlap other elements on the page. */
 /* modify the element's position? You need to use the top, bottom, left, and right properties */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* ========================================================================== REVIEWS & FOOTER
    ========================================================================== */
-
 
 footer {
   text-align: center;
@@ -249,7 +149,7 @@ footer {
   h1.page-title {
     font-size: 2rem;
   }
-  
+
   h3,
   h4 {
     font-size: 1.5rem;
@@ -261,26 +161,7 @@ footer {
   .yogalates-wrapper {
     flex-direction: column;
   }
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
 
-  
-  
-  
-  
-  
-  
-  
-  
 }
 
 /* ========================================================================== ACCESSIBILITY

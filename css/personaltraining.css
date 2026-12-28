@@ -5,13 +5,11 @@
    Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
    re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
 
-@media (min-width: 1000.02px) {
-h2 {
-  font-size: 2.5rem;
-}
-}
-
-
+@import "./shared/shared-01.css";
+@import "./shared/shared-02.css";
+@import "./shared/shared-05.css";
+@import "./shared/shared-07.css";
+@import "./shared/shared-10.css";
 .header {
   height: 100px;
   row-gap: 18px;
@@ -19,17 +17,6 @@ h2 {
 
 .float-r {
   float: right;
-}
-
-.flex {
-  display: flex;
-  /* justify-self: center; */
-}
-
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
 }
 
 .blackaddvert {
@@ -46,20 +33,11 @@ h2 {
   display: none;
 }
 
-.texaligncenter {
-  text-align: center;
-}
-
 .transparenttextdecoration-margin {
   background-color: rgba(255, 255, 255, 0.5);
   padding: 10px;
   margin: 10px;
   align-content: center;
-}
-
-.oblique-text {
-  font-style: oblique;
-  font-weight: 500;
 }
 
 .gray {
@@ -98,5 +76,4 @@ h2 {
   }
 
 }
-
 

@@ -1,15 +1,6 @@
-/* retreat.css — page-local CSS.
-   Loaded by: retreat.html.
-   Every rule here is used by these pages only (runtime audit
-   scripts/pt-verify/css-audit.json); shared chrome lives in style.css.
-   Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
-   re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
 
-.flex {
-  display: flex;
-  /* justify-self: center; */
-}
 
+@import "./shared/shared-01.css";
 .yogaholiday-wrapper {
   display: flex;
   flex-direction: column;
@@ -57,5 +48,4 @@
   }
 
 }
-
 

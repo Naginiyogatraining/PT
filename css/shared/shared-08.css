@@ -1,0 +1,8 @@
+/* Shared rules for: energyballs, index, lemongingerchicken
+   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
+   cluster; @imported at the top of each member cluster (delivery-neutral).
+   Do not regenerate with css-split.cjs without re-extracting. */
+
+.indexbasedecoration {
+  padding: 40px;
+}

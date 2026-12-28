@@ -1,0 +1,22 @@
+/* Shared rules for: home, yoga
+   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
+   cluster; @imported at the top of each member cluster (delivery-neutral).
+   Do not regenerate with css-split.cjs without re-extracting. */
+
+.yp1 {
+  padding-left: 25%;
+}
+
+.yp2 {
+  /* width: 100%; */
+  margin-top: -20%;
+  padding-right: 25%;
+  margin-right: 25%;
+}
+
+.cpp,
+.cpp_yoga {
+  display: flex;
+  float: right;
+  padding: 25px;
+}

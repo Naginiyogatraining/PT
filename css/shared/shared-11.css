@@ -1,0 +1,23 @@
+/* Shared rules for: group, recipes
+   Extracted 2026-12-28 by css-extract-shared.cjs: byte-identical across every member
+   cluster; @imported at the top of each member cluster (delivery-neutral).
+   Do not regenerate with css-split.cjs without re-extracting. */
+
+.golditem-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--gold);
+   /*width: fit-content;    if img size changed the frame width changes too */
+width: 40%;
+  border: 5px solid transparent;
+  border-radius: 20px;
+  overflow: hidden;
+  filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
+}
+
+.golditem-card img {
+  width: 100%;
+  /* height: 100%; */
+  /* A kettlebell workout img merete nem egyezik a tobbivel - ezert nincs height */
+  object-fit: cover;
+}

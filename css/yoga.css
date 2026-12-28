@@ -5,45 +5,13 @@
    Derived by scripts/pt-verify/css-split.cjs — after editing page markup,
    re-run css-audit.cjs then css-split.cjs; pixel-gated by test/dist-gate.cjs. */
 
-@media (min-width: 1000.02px) {
-h2 {
-  font-size: 2.5rem;
-}
-}
-
-
-.flex {
-  display: flex;
-  /* justify-self: center; */
-}
-
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-
-.card-text {
-  padding: 20px;
-  text-align: left;
-}
-
-.xl-text {
-  color: var(--ink-navy);
-  text-shadow: 3px 3px 4px rgb(5, 5, 5);
-  padding-left: 20px;
-}
-
-.xl-text > div {
-  position: absolute;
-  z-index: 1;
-}
-
-.xl-text h1,
-.xl-text h2 {
-  font-size: 3.5rem;
-}
-
+@import "./shared/shared-01.css";
+@import "./shared/shared-05.css";
+@import "./shared/shared-06.css";
+@import "./shared/shared-07.css";
+@import "./shared/shared-14.css";
+@import "./shared/shared-15.css";
+@import "./shared/shared-16.css";
 .blue-transparent {
   background-color: #7faecbda;
 }
@@ -53,17 +21,6 @@ h2 {
   background-repeat: no-repeat;
   background-size: cover;
   padding: 50px;
-}
-
-.yp1 {
-  padding-left: 25%;
-}
-
-.yp2 {
-  /* width: 100%; */
-  margin-top: -20%;
-  padding-right: 25%;
-  margin-right: 25%;
 }
 
 .yp {
@@ -79,30 +36,8 @@ h2 {
   text-align: center;
 }
 
-.yoga-page-intro,
-.lgcfoodprep {
-  width: 50%;
-  padding-right: 20px;
-}
-
 .yogalates {
   flex: 1 1;
-}
-
-.seca-wrapper li,
-.discription li,
-.yoga-page-intro li,
-.backband-wrapper li {
- color:var(--ink-navy);
-  list-style: square;
-  margin-left: 20px;
-  }
-
-.cpp,
-.cpp_yoga {
-  display: flex;
-  float: right;
-  padding: 25px;
 }
 
 .cpp_yoga {
@@ -134,5 +69,4 @@ h2 {
   }
 
 }
-
 

@@ -12,12 +12,17 @@
    them here (.button, .review-button, .transparentbordertextdecoration) —
    keep. Re-apply after any re-split. */
 
+@import "./shared/shared-02.css";
+@import "./shared/shared-07.css";
+@import "./shared/shared-10.css";
+@import "./shared/shared-12.css";
+@import "./shared/shared-13.css";
+@import "./shared/shared-14.css";
 @media (min-width: 1000.02px) {
 h2 {
   font-size: 40px;
 }
 }
-
 
 .header {
   height: 100px;
@@ -35,12 +40,6 @@ h2 {
   margin: 5px;
 }
 
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-
 .review-button {
   border-radius: 4px;
   line-height: 18px;
@@ -48,15 +47,6 @@ h2 {
   background-color: yellow;
   transform: scale(1.1);
   justify-self: center;
-}
-
-.texaligncenter {
-  text-align: center;
-}
-
-.topic-text {
-  padding: 20px;
-  text-align: center;
 }
 
 .transparenttextdecoration {
@@ -81,11 +71,6 @@ h2 {
   padding: 5px 20px;
 }
 
-.oblique-text {
-  font-style: oblique;
-  font-weight: 500;
-}
-
 .services_wrapper {
   background-color: black;
   color: white;
@@ -107,14 +92,6 @@ h2 {
   border-radius: 20px;
 }
 
-.index,
-.home-coachoffer {
-  display: flex;
-  gap: 20px;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-
 .coach__wrapper img {
   margin: 10px;
   height: 300px;
@@ -129,19 +106,6 @@ h2 {
 .yb-wrapper {
   display: flex;
   gap: 50px;
-}
-
-
-
-.yp1 {
-  padding-left: 25%;
-}
-
-.yp2 {
-  /* width: 100%; */
-  margin-top: -20%;
-  padding-right: 25%;
-  margin-right: 25%;
 }
 
 .yp {
@@ -193,13 +157,6 @@ h2 {
   flex: 1 0 40%;
 }
 
-.cpp,
-.cpp_yoga {
-  display: flex;
-  float: right;
-  padding: 25px;
-}
-
 .review {
   display: flex;
   flex-wrap: wrap;
@@ -248,5 +205,4 @@ h2 {
   }
 
 }
-
 
