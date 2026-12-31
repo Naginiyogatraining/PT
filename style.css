@@ -1,5 +1,4 @@
 @import url("./menu.css");
-@import url("./formcarry-container.css");
 
 /* RESET */
 /* http://meyerweb.com/eric/tools/css/reset/ 
@@ -110,7 +109,7 @@ section {
 }
 .header {
   height: 100px;
-  
+  width:auto
 }
 body {
   line-height: 1.5;
@@ -150,7 +149,6 @@ h1 {
   font-weight: bold;
   font-style: normal;
 }
-
 h2 {
   font-size: 2.5rem;
 }
@@ -171,77 +169,11 @@ li {
   list-style: none;
   padding-left: 0px;
 }
-/* INDEX html */
-.indexbasedecoration {
-  padding: 40px;
-}
-.yoga-page-intro,
-.index,
-.home-coachoffer {
-  display: flex;
-  
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.index img {
-  margin: 20px;
-  width: 50%; /* makes the image as wide as its container, and will scale up and down */
-  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
-}
-/* INDEX END */
-.basedecoration {
-  padding: 10px;
-}
-.blackaddvert {
-  display: flex;
-  padding: 10px;
-  background-color: #000000;
-  color: white;
-  text-align: center;
-  justify-content: space-around;
-  align-items: center; /* Vertically centers */
-}
-.blackaddvert img {
-  display: none;
-}
-
-.foodimgsize img,
-.recipe img {
-  height: 300px;
-  width: auto;
-}
-.textandbtn {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px;
-}
-.btn-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-}
-
 /* TEXTDECORATION */
 .xl-text {
   color:rgb(14 43 85);
   text-shadow: 3px 3px 4px rgb(5, 5, 5);
   padding-left: 20px;
-}
-/* .xl-text > div {
-  position: absolute;
-  z-index: 1;
-}
-.xl-text h1 {
-  font-size: 3.5rem;
-} */
-.page100vh {
-  height: 100vh; /*energyballs.htm strech to full screen */
-}
-
-.xtrapadding {
-      padding: 0px 150px 0px 150px;
 }
 .texaligncenter {
   text-align: center;
@@ -258,7 +190,7 @@ li {
   padding: 20px;
   text-align: center;
 }
-.transparenttextdecoration-margin {
+.transparenttextdecoration-personaltraining {
   background-color: rgba(255, 255, 255, 0.5);
   padding: 10px;
   margin: 10px;
@@ -276,27 +208,76 @@ li {
   text-align: center;
   align-content: center;
 }
-.highliht {
+.highlight {
   color: white;
   background-color: #0c1f36;
   font-size: 1.5rem;
   border-radius: 30px;
   padding: 5px 20px;
 }
-
-.center-text {
-  flex-basis: 100%;
-}
-
 .oblique-text {
   font-style: oblique;
   font-weight: 500;
 }
 
+/* INDEX html */
+.indexbasedecoration {
+  padding: 40px;
+}
+.yoga-page-intro,
+.index,
+.home-coachoffer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+.index img {
+  margin: 20px;
+  width: 50%; /* makes the image as wide as its container, and will scale up and down */
+  height: auto; /* keeps the height in proportion, so the image never looks stretched or squashed */
+}
+/* INDEX END */
+
+.foodimgsize img,
+.recipe img {
+  height: 300px;
+  width: auto;
+}
+/* .basedecoration {
+  padding: 10px;
+} */
+.blackaddver-personaltraining {
+  display: flex;
+  padding: 10px;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  justify-content: space-around;
+  align-items: center; /* Vertically centers */
+}
+.blackaddver-personaltraining img {
+  display: none;
+}
+.textandbtn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+
+
 .flex {
   display: flex;
   /* justify-self: center; */
 }
+
 .smallicons {
   display: flex;
   gap: 5px;
@@ -313,12 +294,6 @@ li {
   /* width: 100%; */
   filter: drop-shadow(rgba(0, 0, 0, 0.781) 1rem 1rem 10px);
 }
-
-.align-center {
-  height: 100%;
-  align-items: center;
-}
-
 .links {
   display: flex;
   column-gap: 40px;
@@ -377,7 +352,7 @@ li {
   color: white;
   
 }
-.button a:hover {
+.button:hover {
   background-color: #000000;
   
 }
@@ -501,9 +476,6 @@ width: 40%;
   height: 300px;
   width: 300px;
 }
-
-/* /////////////// consultation-container ////////////////// */
-
 /* /////////////// yogabio-container /////javitva///////////// */
 .bluemandala {
   background-image: url("./pic/bluemandala.jpg");
@@ -630,13 +602,6 @@ gap: 20px;
 .yogalates {
   flex: 1 1;
 }
-
-.groupclass-text {
-  text-align: justify;
-  padding: 40px;
-  margin-top: 250px;
-}
-
 /* ////////////////////////////////////////legal-conact-wrapper/////////////////// */
 
 .legal {
@@ -737,7 +702,6 @@ footer {
   .strech100vh {
     height: 100vh; /*index htm strech to full screen */
   }
-
   .cpp_yoga img {
     width: 120px;
   }
@@ -773,11 +737,6 @@ footer {
    
     height: 150px;
   }
-
-  .media-pttext {
-    display: block;
-    padding-top: 200px;
-  }
 .holiday-wrapper img {
   width: 430px;
 }
@@ -811,7 +770,7 @@ footer {
   .containerwidth {
     width: unset;
   }
-  .blackaddvert img {
+  .blackaddver-personaltraining img {
     display: block;
     width: 50%;
   }
