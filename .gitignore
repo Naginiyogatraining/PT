@@ -1,0 +1,21 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*~
+
+# Local AI/editor tooling (contains local machine info - never commit)
+.continue/
+.cursor/
+.idea/
+.vscode/
+
+# Private assets are kept OUTSIDE the repo (see projects/PT-private-assets)
+*.psd
+*.docx
+*.pdf
+!pic/*.pdf
+
+# Python
+__pycache__/
+*.pyc
